@@ -373,21 +373,6 @@ URL:https://www.kosiceitvalley.sk/events/lokalne-korene-globalne-moznosti
 DTSTART;VALUE=DATE:20260625
 END:VEVENT
 BEGIN:VEVENT
-UID:227c4211ebd28099caa8d7e30de9b693a8395072@cike-events
-DTSTAMP:20250227T100732Z
-CATEGORIES:ITVALLEY
-SUMMARY:🔵 [ITVALLEY] ESG Awards 2026
-LOCATION:Hotel & Restaurant Resort Barca
-DESCRIPTION:V Košice IT Valley otvárame druhý ročník ocenenia ESG Awar
- ds\, iniciatívy\, ktorá oceňuje firmy a jednotlivcov významne prispiev
- ajúcich k udržateľnému rozvoju východného Slovenska a prinášajúci
- ch výnimočné výsledky v oblasti environmentálnych\, sociálnych a ria
- diacich aspektov podnikania.\n\nhttps://www.kosiceitvalley.sk/events/esg-a
- wards-2026
-URL:https://www.kosiceitvalley.sk/events/esg-awards-2026
-DTSTART;VALUE=DATE:20260623
-END:VEVENT
-BEGIN:VEVENT
 UID:f2ed1b5d4dd669198f88f035c96d9b72fea864df@cike-events
 DTSTAMP:20251012T075924Z
 CATEGORIES:ITVALLEY
@@ -401,6 +386,21 @@ DESCRIPTION:Za posledné roky sme úspešne etablovali koncepty Summer Nigh
  ://www.kosiceitvalley.sk/events/summer-night-out-s-kosice-it-valley
 URL:https://www.kosiceitvalley.sk/events/summer-night-out-s-kosice-it-valle
  y
+DTSTART;VALUE=DATE:20260623
+END:VEVENT
+BEGIN:VEVENT
+UID:227c4211ebd28099caa8d7e30de9b693a8395072@cike-events
+DTSTAMP:20250227T100732Z
+CATEGORIES:ITVALLEY
+SUMMARY:🔵 [ITVALLEY] ESG Awards 2026
+LOCATION:Hotel & Restaurant Resort Barca
+DESCRIPTION:V Košice IT Valley otvárame druhý ročník ocenenia ESG Awar
+ ds\, iniciatívy\, ktorá oceňuje firmy a jednotlivcov významne prispiev
+ ajúcich k udržateľnému rozvoju východného Slovenska a prinášajúci
+ ch výnimočné výsledky v oblasti environmentálnych\, sociálnych a ria
+ diacich aspektov podnikania.\n\nhttps://www.kosiceitvalley.sk/events/esg-a
+ wards-2026
+URL:https://www.kosiceitvalley.sk/events/esg-awards-2026
 DTSTART;VALUE=DATE:20260623
 END:VEVENT
 BEGIN:VEVENT
@@ -472,6 +472,22 @@ URL:https://www.kosiceitvalley.sk/events/kasv-slavnostne-odovzdavanie-diplo
 DTSTART;VALUE=DATE:20260612
 END:VEVENT
 BEGIN:VEVENT
+UID:40130c11382592cee13a94bffeaa810837fece79@cike-events
+DTSTAMP:20250922T105630Z
+CATEGORIES:ITVALLEY
+SUMMARY:🔵 [ITVALLEY] Focus Groups: Budúcnosť je automotive
+LOCATION:UVP Technicom
+DESCRIPTION:V spolupráci s Business Košice po konferencii dňa 9.6.2026 n
+ adviažeme na diskusiu pracovným stretnutím\, ktorého cieľom je premen
+ iť idey na konkrétne kroky. Formát troch facilitovaných workshopov pri
+ nesie priestor na hlbšiu spoluprácu\, výmenu skúseností a návrh rie
+ šení pre budúcnosť regiónu.\n\nhttps://www.kosiceitvalley.sk/events/f
+ ocus-groups-buducnost-je-automotive
+URL:https://www.kosiceitvalley.sk/events/focus-groups-buducnost-je-automoti
+ ve
+DTSTART;VALUE=DATE:20260609
+END:VEVENT
+BEGIN:VEVENT
 UID:9d34d1d055cf416785b510116a32ef8a6a0ff349@cike-events
 DTSTAMP:20250913T094249Z
 CATEGORIES:ITVALLEY
@@ -486,22 +502,6 @@ DESCRIPTION:Finále projektu Lab IT Creativity 5 prinesie deň plný techno
  neho ročníka.\n\nhttps://www.kosiceitvalley.sk/events/finale-lab-it-crea
  tivity-5
 URL:https://www.kosiceitvalley.sk/events/finale-lab-it-creativity-5
-DTSTART;VALUE=DATE:20260609
-END:VEVENT
-BEGIN:VEVENT
-UID:40130c11382592cee13a94bffeaa810837fece79@cike-events
-DTSTAMP:20250922T105630Z
-CATEGORIES:ITVALLEY
-SUMMARY:🔵 [ITVALLEY] Focus Groups: Budúcnosť je automotive
-LOCATION:UVP Technicom
-DESCRIPTION:V spolupráci s Business Košice po konferencii dňa 9.6.2026 n
- adviažeme na diskusiu pracovným stretnutím\, ktorého cieľom je premen
- iť idey na konkrétne kroky. Formát troch facilitovaných workshopov pri
- nesie priestor na hlbšiu spoluprácu\, výmenu skúseností a návrh rie
- šení pre budúcnosť regiónu.\n\nhttps://www.kosiceitvalley.sk/events/f
- ocus-groups-buducnost-je-automotive
-URL:https://www.kosiceitvalley.sk/events/focus-groups-buducnost-je-automoti
- ve
 DTSTART;VALUE=DATE:20260609
 END:VEVENT
 BEGIN:VEVENT
@@ -774,20 +774,6 @@ URL:https://www.kosiceitvalley.sk/events/dam-how-to-build-a-startup-as-a-st
 DTSTART;VALUE=DATE:20260415
 END:VEVENT
 BEGIN:VEVENT
-UID:b173e3f3433d4a0013dac03e352e5dd1029bf699@cike-events
-DTSTAMP:20250328T161828Z
-CATEGORIES:ITVALLEY
-SUMMARY:🔵 [ITVALLEY] AI Community Meetup
-LOCATION:Tabačka- kino\, Košice
-DESCRIPTION:Pozývame vás na AI Meetup\, ktorý sa uskutoční 9. apríla 
- 2026 v Tabačke Kulturfabrik v Košiciach. Podujatie organizuje Košice IT
-  Valley v spolupráci so spoločnosťou AT&T a je určené pre všetkých 
- nadšencov umelej inteligencie – od študentov až po profesionálov z p
- raxe.\n\nhttps://www.kosiceitvalley.sk/events/ai-meetup
-URL:https://www.kosiceitvalley.sk/events/ai-meetup
-DTSTART;VALUE=DATE:20260409
-END:VEVENT
-BEGIN:VEVENT
 UID:75703ed0a09947b64a345e581e72fd20435a68a9@cike-events
 DTSTAMP:20250618T072022Z
 CATEGORIES:ITVALLEY
@@ -802,6 +788,20 @@ DESCRIPTION:Odborný online webinár zameraný na pripravovanú smernicu E
  novania-smernica-eu
 URL:https://www.kosiceitvalley.sk/events/odborny-webinar-transparentnost-od
  menovania-smernica-eu
+DTSTART;VALUE=DATE:20260409
+END:VEVENT
+BEGIN:VEVENT
+UID:b173e3f3433d4a0013dac03e352e5dd1029bf699@cike-events
+DTSTAMP:20250328T161828Z
+CATEGORIES:ITVALLEY
+SUMMARY:🔵 [ITVALLEY] AI Community Meetup
+LOCATION:Tabačka- kino\, Košice
+DESCRIPTION:Pozývame vás na AI Meetup\, ktorý sa uskutoční 9. apríla 
+ 2026 v Tabačke Kulturfabrik v Košiciach. Podujatie organizuje Košice IT
+  Valley v spolupráci so spoločnosťou AT&T a je určené pre všetkých 
+ nadšencov umelej inteligencie – od študentov až po profesionálov z p
+ raxe.\n\nhttps://www.kosiceitvalley.sk/events/ai-meetup
+URL:https://www.kosiceitvalley.sk/events/ai-meetup
 DTSTART;VALUE=DATE:20260409
 END:VEVENT
 BEGIN:VEVENT
@@ -1151,23 +1151,6 @@ DESCRIPTION:Cassovia Code Meetup ukáže\, ako premeniť LLM z experimentu
  o-stavat-a-spravovat-ai-systemy
 URL:https://www.kosiceitvalley.sk/events/prompt-to-production-ako-stavat-a-
  spravovat-ai-systemy
-DTSTART;VALUE=DATE:20251022
-END:VEVENT
-BEGIN:VEVENT
-UID:824a18c3e006d39aa962abc14ad77fefe8833374@cike-events
-DTSTAMP:20251203T163550Z
-CATEGORIES:ITVALLEY
-SUMMARY:🔵 [ITVALLEY] DAM: Entrepreneurship as a possibility for Data Ana
- lysts
-LOCATION:Jesenná 566/5\, 040 01 Košice
-DESCRIPTION:Prednáška ukáže\, ako môžu dátoví analytici uplatniť p
- odnikateľské myslenie vo svojej práci a využiť svoje zručnosti na tv
- orbu inovácií a hodnoty v organizácii. Rečníkom je Ludwig Stendahl\, 
- skúsený konzultant\, podnikateľ a mentor so 40-ročnou praxou v podpore
-  startupov po celej Európe.\n\nhttps://www.kosiceitvalley.sk/events/dam-e
- ntrepreneurship-as-a-possibility-for-data-analysts
-URL:https://www.kosiceitvalley.sk/events/dam-entrepreneurship-as-a-possibil
- ity-for-data-analysts
 DTSTART;VALUE=DATE:20251022
 END:VEVENT
 BEGIN:VEVENT
@@ -2827,22 +2810,6 @@ DTSTART:20261203T070000Z
 DTEND:20261203T130000Z
 END:VEVENT
 BEGIN:VEVENT
-UID:ceb7864765e11ea27863a0dbf11b4b2677f6c83d@cike-events
-DTSTAMP:20250329T220342Z
-CATEGORIES:SOPK
-SUMMARY:🟧 [SOPK] AKO ZVÝŠIŤ OBRAT A ZISK FIRMY POMOCOU OBCHODNÝCH AK
- TIVÍT
-DESCRIPTION:Žilinská regionálna komora SOPK Vás pozýva na odborný sem
- inár: AKO ZVÝŠIŤ OBRAT A ZISK FIRMY POMOCOU OBCHODNÝCH AKTIVÍT Term
- ín: 3.12.2026\, štvrtok  od 9.00 - 15.00 hod (prezentácia od 8:30) Mie
- sto: zasadačka [...] \\n\n\nhttps://www.sopk.sk/event/ako-zvysit-obrat-a-
- zisk-firmy-pomocou-obchodnych-aktivit
-URL:https://www.sopk.sk/event/ako-zvysit-obrat-a-zisk-firmy-pomocou-obchodn
- ych-aktivit
-DTSTART:20261203T080000Z
-DTEND:20261203T140000Z
-END:VEVENT
-BEGIN:VEVENT
 UID:aaa6a5ede0c37a27a1ec607ed674539445d85dfa@cike-events
 DTSTAMP:20250805T045004Z
 CATEGORIES:SOPK
@@ -2981,6 +2948,42 @@ URL:https://www.sopk.sk/event/verejne-obstaravanie-ako-konkurencna-prilezit
  o-uzatvorenie-zmluvy
 DTSTART:20270121T080000Z
 DTEND:20270121T110000Z
+END:VEVENT
+BEGIN:VEVENT
+UID:239808e8a8abf3927d07e291eb0197bdeeb4b9a9@cike-events
+DTSTAMP:20250414T063723Z
+CATEGORIES:SOPK
+SUMMARY:🟧 [SOPK] Majte svoje energie pod kontrolou Koľko vás v skutoč
+ nosti stoja energie a kde môžete ušetriť už dnes
+LOCATION:Trnavský samosprávny kraj\, Starohájska 10\, Trnava
+DESCRIPTION:Trnavská regionálna komora SOPK pripravuje odborný prezenčn
+ ý seminár zameraný na efektívne riadenie energií vo firmách. Podujat
+ ie je určené podnikateľom\, manažérom\, pracovníkom nákupu\, techni
+ ckým riaditeľom aj všetkým\, ktorí hľadajú možnosti znižovania pr
+ evádzkových [...] \\n\n\nhttps://www.sopk.sk/event/majte-svoje-energie-p
+ od-kontrolou-kolko-vas-v-skutocnosti-stoja-energie-a-kde-mozete-usetrit-uz
+ -dnes
+URL:https://www.sopk.sk/event/majte-svoje-energie-pod-kontrolou-kolko-vas-v
+ -skutocnosti-stoja-energie-a-kde-mozete-usetrit-uz-dnes
+DTSTART:20270126T080000Z
+DTEND:20270126T110000Z
+END:VEVENT
+BEGIN:VEVENT
+UID:1798a18f6cd64892bc1ec2b0a245e348c59cd15d@cike-events
+DTSTAMP:20251228T171601Z
+CATEGORIES:SOPK
+SUMMARY:🟧 [SOPK] Ako dostať majiteľa z operatívy a firmu na vyššiu 
+ úroveň?
+LOCATION:Trnavský samosprávny kraj\, Starohájska 10\, Trnava
+DESCRIPTION:Ako vybudovať firmu\, ktorá funguje aj bez neustálej prítom
+ nosti majiteľa Trnavská regionálna komora SOPK pozýva podnikateľov\, 
+ majiteľov firiem a lídrov na odborný seminár zameraný na efektívne r
+ iadenie spoločností a vytváranie podmienok [...] \\n\n\nhttps://www.sop
+ k.sk/event/ako-dostat-majitela-z-operativy-a-firmu-na-vyssiu-uroven
+URL:https://www.sopk.sk/event/ako-dostat-majitela-z-operativy-a-firmu-na-vy
+ ssiu-uroven
+DTSTART:20270202T080000Z
+DTEND:20270202T120000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:79eac0f6a626191af36138f36f1b00aa0c856d14@cike-events
