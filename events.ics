@@ -6,20 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:CIKE Events
 X-WR-TIMEZONE:Europe/Bratislava
 BEGIN:VEVENT
-UID:0a9a64acb25e558a3a603a99c3a8a36084d6f107@cike-events
-DTSTAMP:20251109T195346Z
-CATEGORIES:ITVALLEY
-SUMMARY:🔵 [ITVALLEY] Forbes Growclub & IT Valley Košice
-LOCATION:Textilná 7/A\, Košice
-DESCRIPTION:Prvé stretnutie s podnikateľskou komunitou Forbes Growclub! S
- tretnutie podnikateľov je určené majiteľom firiem pôsobiacich v našo
- m regióne\, ktorí riešia podobné výzvy.\n\nhttps://www.kosiceitvalley
- .sk/events/forbes-growth-club-it-valley-kosice
-URL:https://www.kosiceitvalley.sk/events/forbes-growth-club-it-valley-kosic
- e
-DTSTART;VALUE=DATE:20261202
-END:VEVENT
-BEGIN:VEVENT
 UID:b42c82dbd135da39d594296b88b4150efe48aa52@cike-events
 DTSTAMP:20250905T023207Z
 CATEGORIES:ITVALLEY
@@ -34,6 +20,23 @@ URL:https://www.kosiceitvalley.sk/events/crack-the-season-kosice-it-valley-
 DTSTART;VALUE=DATE:20261209
 END:VEVENT
 BEGIN:VEVENT
+UID:d2b988a53cc54d5dec1bea6ee14ac52df0bd9119@cike-events
+DTSTAMP:20250120T154735Z
+CATEGORIES:ITVALLEY
+SUMMARY:🔵 [ITVALLEY] Ženy v IT: Beseda s Luciou Huštatýovou na SSOŠ 
+ DSA Trebišov
+LOCATION:DSA Trebišov
+DESCRIPTION:Dňa 15. decembra 2026 sa na SSOŠ DSA v Trebišove uskutoční
+  beseda s Luciou Huštatýovou\, medzinárodne uznávanou IT expertkou na 
+ Oracle. Cieľom stretnutia je motivovať dievčatá k štúdiu IT a techni
+ ckých odborov a predstaviť im možnosti kariéry v technologickom sektor
+ e.\n\nhttps://www.kosiceitvalley.sk/events/zeny-v-it-beseda-s-luciou-husta
+ tyovou-na-ssos-dsa-trebisov
+URL:https://www.kosiceitvalley.sk/events/zeny-v-it-beseda-s-luciou-hustatyo
+ vou-na-ssos-dsa-trebisov
+DTSTART;VALUE=DATE:20261215
+END:VEVENT
+BEGIN:VEVENT
 UID:cdb36ad85823dff904ab1c62d3e68c45cdb25278@cike-events
 DTSTAMP:20250402T163432Z
 CATEGORIES:ITVALLEY
@@ -46,6 +49,20 @@ DESCRIPTION:Už po piatykrát otvoríme dvere Zborovne\, konferencie\, ktor
  ://www.kosiceitvalley.sk/events/zborovna-5
 URL:https://www.kosiceitvalley.sk/events/zborovna-5
 DTSTART;VALUE=DATE:20270218
+END:VEVENT
+BEGIN:VEVENT
+UID:0a9a64acb25e558a3a603a99c3a8a36084d6f107@cike-events
+DTSTAMP:20251109T195346Z
+CATEGORIES:ITVALLEY
+SUMMARY:🔵 [ITVALLEY] Forbes Growclub & IT Valley Košice
+LOCATION:Textilná 7/A\, Košice
+DESCRIPTION:Prvé stretnutie s podnikateľskou komunitou Forbes Growclub! S
+ tretnutie podnikateľov je určené majiteľom firiem pôsobiacich v našo
+ m regióne\, ktorí riešia podobné výzvy.\n\nhttps://www.kosiceitvalley
+ .sk/events/forbes-growth-club-it-valley-kosice
+URL:https://www.kosiceitvalley.sk/events/forbes-growth-club-it-valley-kosic
+ e
+DTSTART;VALUE=DATE:20261202
 END:VEVENT
 BEGIN:VEVENT
 UID:62d96164ecbf149d81fb428eb1ab5a4a42b8c115@cike-events
@@ -78,19 +95,6 @@ URL:https://www.kosiceitvalley.sk/events/industry-4-0-showroom-mitsubishi-e
 DTSTART;VALUE=DATE:20261124
 END:VEVENT
 BEGIN:VEVENT
-UID:66a17d068af7d49b9b28ad359a1ed435d36d17df@cike-events
-DTSTAMP:20250630T005310Z
-CATEGORIES:ITVALLEY
-SUMMARY:🔵 [ITVALLEY] Od obchodu až po výrobu
-LOCATION:Bezplatný webinár
-DESCRIPTION:Naša členská spoločnosť Telegrafia\, a.s. pozýva na bezpl
- atný online webinár Od obchodu po výrobu\, ktorý ukáže\, ako efektí
- vne prepojiť obchod\, sklad a výrobu v jednom systéme.\n\nhttps://www.k
- osiceitvalley.sk/events/od-obchodu-az-po-vyrobu
-URL:https://www.kosiceitvalley.sk/events/od-obchodu-az-po-vyrobu
-DTSTART;VALUE=DATE:20261119
-END:VEVENT
-BEGIN:VEVENT
 UID:306f1c377a7a82bd977c368ff1c4770ed56afc92@cike-events
 DTSTAMP:20250805T223722Z
 CATEGORIES:ITVALLEY
@@ -104,6 +108,19 @@ DESCRIPTION:Ako zabezpečiť kontinuitu firmy\, ochrániť jej majetok a za
  sa-firma-pripravena-fungovat-aj-bez-vas
 URL:https://www.kosiceitvalley.sk/events/je-vasa-firma-pripravena-fungovat-
  aj-bez-vas
+DTSTART;VALUE=DATE:20261119
+END:VEVENT
+BEGIN:VEVENT
+UID:66a17d068af7d49b9b28ad359a1ed435d36d17df@cike-events
+DTSTAMP:20250630T005310Z
+CATEGORIES:ITVALLEY
+SUMMARY:🔵 [ITVALLEY] Od obchodu až po výrobu
+LOCATION:Bezplatný webinár
+DESCRIPTION:Naša členská spoločnosť Telegrafia\, a.s. pozýva na bezpl
+ atný online webinár Od obchodu po výrobu\, ktorý ukáže\, ako efektí
+ vne prepojiť obchod\, sklad a výrobu v jednom systéme.\n\nhttps://www.k
+ osiceitvalley.sk/events/od-obchodu-az-po-vyrobu
+URL:https://www.kosiceitvalley.sk/events/od-obchodu-az-po-vyrobu
 DTSTART;VALUE=DATE:20261119
 END:VEVENT
 BEGIN:VEVENT
@@ -136,21 +153,6 @@ URL:https://www.kosiceitvalley.sk/events/business-breakfast-ai-for-leaders-
 DTSTART;VALUE=DATE:20261112
 END:VEVENT
 BEGIN:VEVENT
-UID:6c549c86719415a0c5f31262fc239310c16c3585@cike-events
-DTSTAMP:20250721T184549Z
-CATEGORIES:ITVALLEY
-SUMMARY:🔵 [ITVALLEY] Hackathon | Code. Solve. Impact.
-LOCATION:UVP Technicom\, Němcovej 5
-DESCRIPTION:Programovanie. Mentoring. Zábava. Účastníkov čaká intenz
- ívne 24-hodinové podujatie\, počas ktorého budú riešiť technické v
- ýzvy\, konzultovať svoje nápady s mentormi a pracovať na funkčných a
-  inovatívnych riešeniach.\n\nhttps://www.kosiceitvalley.sk/events/hackat
- on
-URL:https://www.kosiceitvalley.sk/events/hackaton
-DTSTART;VALUE=DATE:20261110
-DTEND;VALUE=DATE:20261112
-END:VEVENT
-BEGIN:VEVENT
 UID:46f8f7eda441d06314f8fddc44840d8a911e335b@cike-events
 DTSTAMP:20250320T065634Z
 CATEGORIES:ITVALLEY
@@ -164,6 +166,21 @@ DESCRIPTION:AI už dnes mení spôsob\, akým plánujeme projekty\, riadime
 URL:https://www.kosiceitvalley.sk/events/buducnost-netechnickych-roli-v-ere
  -ai
 DTSTART;VALUE=DATE:20261110
+END:VEVENT
+BEGIN:VEVENT
+UID:6c549c86719415a0c5f31262fc239310c16c3585@cike-events
+DTSTAMP:20250721T184549Z
+CATEGORIES:ITVALLEY
+SUMMARY:🔵 [ITVALLEY] Hackathon | Code. Solve. Impact.
+LOCATION:UVP Technicom\, Němcovej 5
+DESCRIPTION:Programovanie. Mentoring. Zábava. Účastníkov čaká intenz
+ ívne 24-hodinové podujatie\, počas ktorého budú riešiť technické v
+ ýzvy\, konzultovať svoje nápady s mentormi a pracovať na funkčných a
+  inovatívnych riešeniach.\n\nhttps://www.kosiceitvalley.sk/events/hackat
+ on
+URL:https://www.kosiceitvalley.sk/events/hackaton
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261112
 END:VEVENT
 BEGIN:VEVENT
 UID:0a473b2dedfced3bf91864ecb99a12c5e1ce4145@cike-events
@@ -1152,22 +1169,6 @@ URL:https://www.kosiceitvalley.sk/events/fail-fast-grow-smart
 DTSTART;VALUE=DATE:20251027
 END:VEVENT
 BEGIN:VEVENT
-UID:fe32f8a37640c009b52247787638be4e48dbdefa@cike-events
-DTSTAMP:20250725T223408Z
-CATEGORIES:ITVALLEY
-SUMMARY:🔵 [ITVALLEY] PROMPT TO PRODUCTION\, Ako stavať a spravovať AI 
- systémy
-LOCATION:Kasárne/Kulturpark\, budova Bravo - 3. poschodie
-DESCRIPTION:Cassovia Code Meetup ukáže\, ako premeniť LLM z experimentu 
- na spoľahlivý a efektívny prvok komplexných riešení. O svoje skúsen
- osti sa podelia Martin Majerníček (Nordics) a Viktor Mitruk (First Line 
- Software).\n\nhttps://www.kosiceitvalley.sk/events/prompt-to-production-ak
- o-stavat-a-spravovat-ai-systemy
-URL:https://www.kosiceitvalley.sk/events/prompt-to-production-ako-stavat-a-
- spravovat-ai-systemy
-DTSTART;VALUE=DATE:20251022
-END:VEVENT
-BEGIN:VEVENT
 UID:824a18c3e006d39aa962abc14ad77fefe8833374@cike-events
 DTSTAMP:20251203T163550Z
 CATEGORIES:ITVALLEY
@@ -1182,6 +1183,22 @@ DESCRIPTION:Prednáška ukáže\, ako môžu dátoví analytici uplatniť p
  ntrepreneurship-as-a-possibility-for-data-analysts
 URL:https://www.kosiceitvalley.sk/events/dam-entrepreneurship-as-a-possibil
  ity-for-data-analysts
+DTSTART;VALUE=DATE:20251022
+END:VEVENT
+BEGIN:VEVENT
+UID:fe32f8a37640c009b52247787638be4e48dbdefa@cike-events
+DTSTAMP:20250725T223408Z
+CATEGORIES:ITVALLEY
+SUMMARY:🔵 [ITVALLEY] PROMPT TO PRODUCTION\, Ako stavať a spravovať AI 
+ systémy
+LOCATION:Kasárne/Kulturpark\, budova Bravo - 3. poschodie
+DESCRIPTION:Cassovia Code Meetup ukáže\, ako premeniť LLM z experimentu 
+ na spoľahlivý a efektívny prvok komplexných riešení. O svoje skúsen
+ osti sa podelia Martin Majerníček (Nordics) a Viktor Mitruk (First Line 
+ Software).\n\nhttps://www.kosiceitvalley.sk/events/prompt-to-production-ak
+ o-stavat-a-spravovat-ai-systemy
+URL:https://www.kosiceitvalley.sk/events/prompt-to-production-ako-stavat-a-
+ spravovat-ai-systemy
 DTSTART;VALUE=DATE:20251022
 END:VEVENT
 BEGIN:VEVENT
@@ -1818,43 +1835,6 @@ URL:https://www.kosiceitvalley.sk/events/workshop-pre-zeny-digitalny-market
 DTSTART;VALUE=DATE:20240516
 END:VEVENT
 BEGIN:VEVENT
-UID:b740e4781516d5ffaa03cd77699e066fa5565ad9@cike-events
-DTSTAMP:20250720T004318Z
-CATEGORIES:AMCHAM
-SUMMARY:🟢 [AMCHAM] Sustainability in Practice: Košice Edition
-LOCATION:Univerzitný vedecký park TECHNICOM\, Boženy Němcovej 5\, Koši
- ce
-DESCRIPTION:Workshop in Košice\n\nhttps://amcham.sk/events/3737/sustainabi
- lity-in-practice-kosice-edition
-URL:https://amcham.sk/events/3737/sustainability-in-practice-kosice-edition
-DTSTART;VALUE=DATE:20261202
-END:VEVENT
-BEGIN:VEVENT
-UID:3261d82ca77e13d5e0d3a87d3c41dd9ad9c9e8f8@cike-events
-DTSTAMP:20250408T232101Z
-CATEGORIES:AMCHAM
-SUMMARY:🟢 [AMCHAM] Leadership 2027: Navigating Change Through Mindset an
- d Coaching.
-LOCATION:Hotel Loft\, Štefánikova 4\, BA
-DESCRIPTION:Breakfast Roundtable organized by International Coaching Federa
- tion – Slovak Charter Chapter\n\nhttps://amcham.sk/events/3738/leadershi
- p-2027-navigating-change-through-mindset-and-coaching
-URL:https://amcham.sk/events/3738/leadership-2027-navigating-change-through
- -mindset-and-coaching
-DTSTART;VALUE=DATE:20261202
-END:VEVENT
-BEGIN:VEVENT
-UID:2160831e982fd9184649e8d68d80ecdc2664373e@cike-events
-DTSTAMP:20250623T031110Z
-CATEGORIES:AMCHAM
-SUMMARY:🟢 [AMCHAM] CBAM: What Obligations Await You in 2027?
-LOCATION:online | Zoom
-DESCRIPTION:webcast organized by Deloitte\n\nhttps://amcham.sk/events/3753/
- cbam-what-obligations-await-you-in-2027
-URL:https://amcham.sk/events/3753/cbam-what-obligations-await-you-in-2027
-DTSTART;VALUE=DATE:20261202
-END:VEVENT
-BEGIN:VEVENT
 UID:520eec92e78cf0c5e25e7aa7fab6d5ddd503893e@cike-events
 DTSTAMP:20251021T023838Z
 CATEGORIES:AMCHAM
@@ -1904,6 +1884,17 @@ URL:https://amcham.sk/events/3750/manpowergroup-employment-outlook-survey
 DTSTART;VALUE=DATE:20261210
 END:VEVENT
 BEGIN:VEVENT
+UID:9025df22c8e71fb70e8b82dc7a11e3cde0002e6c@cike-events
+DTSTAMP:20250716T124612Z
+CATEGORIES:AMCHAM
+SUMMARY:🟢 [AMCHAM] Health Care Conference
+LOCATION:Jurkovičova Tepláreň\, Bottova 1\, Bratislava
+DESCRIPTION:Investing in Better Health: Value\, Access\, Impact\n\nhttps://
+ amcham.sk/events/3754/health-care-conference
+URL:https://amcham.sk/events/3754/health-care-conference
+DTSTART;VALUE=DATE:20260223
+END:VEVENT
+BEGIN:VEVENT
 UID:6bd672e213c75676e210fe35deaeff71cb666ef1@cike-events
 DTSTAMP:20250104T221336Z
 CATEGORIES:AMCHAM
@@ -1925,6 +1916,18 @@ DESCRIPTION:Conference\n\nhttps://amcham.sk/events/3746/energy-digital-conf
  erence-2027
 URL:https://amcham.sk/events/3746/energy-digital-conference-2027
 DTSTART;VALUE=DATE:20260316
+END:VEVENT
+BEGIN:VEVENT
+UID:b740e4781516d5ffaa03cd77699e066fa5565ad9@cike-events
+DTSTAMP:20250720T004318Z
+CATEGORIES:AMCHAM
+SUMMARY:🟢 [AMCHAM] Sustainability in Practice: Košice Edition
+LOCATION:Univerzitný vedecký park TECHNICOM\, Boženy Němcovej 5\, Koši
+ ce
+DESCRIPTION:Workshop in Košice\n\nhttps://amcham.sk/events/3737/sustainabi
+ lity-in-practice-kosice-edition
+URL:https://amcham.sk/events/3737/sustainability-in-practice-kosice-edition
+DTSTART;VALUE=DATE:20261202
 END:VEVENT
 BEGIN:VEVENT
 UID:fd7a1849679f179129582b53d2359497e4ecbea7@cike-events
@@ -2772,18 +2775,6 @@ URL:https://amcham.sk/events/3542/amcham-bscf-11th-annual-business-centers-
 DTSTART;VALUE=DATE:20251204
 END:VEVENT
 BEGIN:VEVENT
-UID:0bbe5e23d0a5e79251a549baa84dd5a46c073455@cike-events
-DTSTAMP:20251118T121010Z
-CATEGORIES:AMCHAM
-SUMMARY:🟢 [AMCHAM] E-Invoicing in Slovakia – From Law to Practice
-LOCATION:Univerzitný vedecký park TECHNICOM\, Boženy Němcovej 5
-DESCRIPTION:Workshop in Košice\n\nhttps://amcham.sk/events/3579/e-invoicin
- g-in-slovakia-from-law-to-practice
-URL:https://amcham.sk/events/3579/e-invoicing-in-slovakia-from-law-to-pract
- ice
-DTSTART;VALUE=DATE:20251202
-END:VEVENT
-BEGIN:VEVENT
 UID:e6e9830aba44339e9de11770797e66030d1fdaa4@cike-events
 DTSTAMP:20250302T215415Z
 CATEGORIES:SOPK
@@ -3008,6 +2999,24 @@ URL:https://www.sopk.sk/event/incoterms-2020-pod-lupou-co-firmy-najcastejsi
  e-podcenuju
 DTSTART:20270209T083000Z
 DTEND:20270209T123000Z
+END:VEVENT
+BEGIN:VEVENT
+UID:222724bdfe4f6439929f80469aa037e37ff4935c@cike-events
+DTSTAMP:20251023T064104Z
+CATEGORIES:SOPK
+SUMMARY:🟧 [SOPK] Orientujeme sa v sankciách – Je možný obchod s kra
+ jinami\, kde platia odvetvové a cielené reštrikcie a sankcie?
+LOCATION:Trnavský samosprávny kraj\, Starohájska 10\, Trnava
+DESCRIPTION:Trnavská regionálna komora SOPK Vás pozýva na odborný prez
+ enčný seminár zameraný na aktuálnu problematiku medzinárodných sank
+ cií\, reštriktívnych opatrení a ich dopadov na obchodné vzťahy. V č
+ ase rastúceho počtu sankčných režimov a [...] \\n\n\nhttps://www.sopk
+ .sk/event/orientujeme-sa-v-sankciach-je-mozny-obchod-s-krajinami-kde-plati
+ a-odvetvove-a-cielene-restrikcie-a-sankcie
+URL:https://www.sopk.sk/event/orientujeme-sa-v-sankciach-je-mozny-obchod-s-
+ krajinami-kde-platia-odvetvove-a-cielene-restrikcie-a-sankcie
+DTSTART:20270211T083000Z
+DTEND:20270211T130000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:94b4dc84d44cee21968046a770d647b7373384b8@cike-events
