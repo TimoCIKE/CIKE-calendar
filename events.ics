@@ -669,22 +669,6 @@ URL:https://www.kosiceitvalley.sk/events/code-meets-industry
 DTSTART;VALUE=DATE:20260521
 END:VEVENT
 BEGIN:VEVENT
-UID:dee7e62ea588eceba08feef4ae8d9601de29b61a@cike-events
-DTSTAMP:20250824T052620Z
-CATEGORIES:ITVALLEY
-SUMMARY:🔵 [ITVALLEY] Seminár: Objavte\, ako digitalizácia a AI menia r
- iadenie firiem v roku 2026
-LOCATION:Telegrafia\, a.s.\, Lomená 1\, Košice
-DESCRIPTION:Na seminári vám naša členská spoločnosť Telegrafia uká
- že \, ako mať všetky kľúčové informácie na jednom mieste a robiť 
- lepšie rozhodnutia pomocou moderného ERP systému Microsoft Dynamics 365
-  Business Central.\n\nhttps://www.kosiceitvalley.sk/events/seminar-objavte
- -ako-digitalizacia-a-ai-menia-riadenie-firiem-v-roku-2026
-URL:https://www.kosiceitvalley.sk/events/seminar-objavte-ako-digitalizacia-
- a-ai-menia-riadenie-firiem-v-roku-2026
-DTSTART;VALUE=DATE:20260520
-END:VEVENT
-BEGIN:VEVENT
 UID:e66cd33bcf2f38fb5257e98deb8ab4bcc5d07967@cike-events
 DTSTAMP:20250827T084058Z
 CATEGORIES:ITVALLEY
@@ -699,6 +683,22 @@ DESCRIPTION:Konferencia prináša pohľad na automobilový priemysel ako k
  ferencia
 URL:https://www.kosiceitvalley.sk/events/region-buducnosti-automotive-konfe
  rencia
+DTSTART;VALUE=DATE:20260520
+END:VEVENT
+BEGIN:VEVENT
+UID:dee7e62ea588eceba08feef4ae8d9601de29b61a@cike-events
+DTSTAMP:20250824T052620Z
+CATEGORIES:ITVALLEY
+SUMMARY:🔵 [ITVALLEY] Seminár: Objavte\, ako digitalizácia a AI menia r
+ iadenie firiem v roku 2026
+LOCATION:Telegrafia\, a.s.\, Lomená 1\, Košice
+DESCRIPTION:Na seminári vám naša členská spoločnosť Telegrafia uká
+ že \, ako mať všetky kľúčové informácie na jednom mieste a robiť 
+ lepšie rozhodnutia pomocou moderného ERP systému Microsoft Dynamics 365
+  Business Central.\n\nhttps://www.kosiceitvalley.sk/events/seminar-objavte
+ -ako-digitalizacia-a-ai-menia-riadenie-firiem-v-roku-2026
+URL:https://www.kosiceitvalley.sk/events/seminar-objavte-ako-digitalizacia-
+ a-ai-menia-riadenie-firiem-v-roku-2026
 DTSTART;VALUE=DATE:20260520
 END:VEVENT
 BEGIN:VEVENT
@@ -2748,31 +2748,6 @@ URL:https://amcham.sk/events/3529/esg-best-practice-sharing-kosice-edition
 DTSTART;VALUE=DATE:20251211
 END:VEVENT
 BEGIN:VEVENT
-UID:be3cfe50361d22adf0126552c64f21cefc242a03@cike-events
-DTSTAMP:20250806T192327Z
-CATEGORIES:AMCHAM
-SUMMARY:🟢 [AMCHAM] Navigating Change: Coaching Teams in an Age of Techno
- logy and Turbulence
-LOCATION:The Spot Cowork \, 8th floor\, Skypark\, Bottova 2/A\, Bratislava
-DESCRIPTION:Workshop\n\nhttps://amcham.sk/events/3581/navigating-change-coa
- ching-teams-in-an-age-of-technology-and-turbulence
-URL:https://amcham.sk/events/3581/navigating-change-coaching-teams-in-an-ag
- e-of-technology-and-turbulence
-DTSTART;VALUE=DATE:20251204
-END:VEVENT
-BEGIN:VEVENT
-UID:0425597236aaad9e610d4eab5dcbe08fce9eca94@cike-events
-DTSTAMP:20250515T034917Z
-CATEGORIES:AMCHAM
-SUMMARY:🟢 [AMCHAM] AmCham BSCF 11th Annual Business Centers Conference
-LOCATION:Jurkovičova Tepláreň\, Bottova 1\, Bratislava
-DESCRIPTION:Future-Ready Business: Trust\, Talent & Technology\n\nhttps://a
- mcham.sk/events/3542/amcham-bscf-11th-annual-business-centers-conference
-URL:https://amcham.sk/events/3542/amcham-bscf-11th-annual-business-centers-
- conference
-DTSTART;VALUE=DATE:20251204
-END:VEVENT
-BEGIN:VEVENT
 UID:aaa6a5ede0c37a27a1ec607ed674539445d85dfa@cike-events
 DTSTAMP:20250805T045004Z
 CATEGORIES:SOPK
@@ -3154,7 +3129,7 @@ UID:01afea84b1c8b3fbb2ac3b2bc5d1c10707daf3bc@cike-events
 DTSTAMP:20250606T022141Z
 CATEGORIES:SOPK
 SUMMARY:🟧 [SOPK] Elektronické schránky a elektronické doručovanie v 
- praxi – nové Slovensko.sk a zmeny v roku 2027
+ praxi – aktuality v roku 2027
 LOCATION:Trnavský samosprávny kraj\, Starohájska 10\, Trnava
 DESCRIPTION:Trnavská regionálna komora SOPK pripravuje odborný seminár 
  zameraný na elektronické schránky\, elektronické doručovanie a pripra
