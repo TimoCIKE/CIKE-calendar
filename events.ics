@@ -95,6 +95,19 @@ URL:https://www.kosiceitvalley.sk/events/industry-4-0-showroom-mitsubishi-e
 DTSTART;VALUE=DATE:20261124
 END:VEVENT
 BEGIN:VEVENT
+UID:66a17d068af7d49b9b28ad359a1ed435d36d17df@cike-events
+DTSTAMP:20250630T005310Z
+CATEGORIES:ITVALLEY
+SUMMARY:🔵 [ITVALLEY] Od obchodu až po výrobu
+LOCATION:Bezplatný webinár
+DESCRIPTION:Naša členská spoločnosť Telegrafia\, a.s. pozýva na bezpl
+ atný online webinár Od obchodu po výrobu\, ktorý ukáže\, ako efektí
+ vne prepojiť obchod\, sklad a výrobu v jednom systéme.\n\nhttps://www.k
+ osiceitvalley.sk/events/od-obchodu-az-po-vyrobu
+URL:https://www.kosiceitvalley.sk/events/od-obchodu-az-po-vyrobu
+DTSTART;VALUE=DATE:20261119
+END:VEVENT
+BEGIN:VEVENT
 UID:306f1c377a7a82bd977c368ff1c4770ed56afc92@cike-events
 DTSTAMP:20250805T223722Z
 CATEGORIES:ITVALLEY
@@ -108,19 +121,6 @@ DESCRIPTION:Ako zabezpečiť kontinuitu firmy\, ochrániť jej majetok a za
  sa-firma-pripravena-fungovat-aj-bez-vas
 URL:https://www.kosiceitvalley.sk/events/je-vasa-firma-pripravena-fungovat-
  aj-bez-vas
-DTSTART;VALUE=DATE:20261119
-END:VEVENT
-BEGIN:VEVENT
-UID:66a17d068af7d49b9b28ad359a1ed435d36d17df@cike-events
-DTSTAMP:20250630T005310Z
-CATEGORIES:ITVALLEY
-SUMMARY:🔵 [ITVALLEY] Od obchodu až po výrobu
-LOCATION:Bezplatný webinár
-DESCRIPTION:Naša členská spoločnosť Telegrafia\, a.s. pozýva na bezpl
- atný online webinár Od obchodu po výrobu\, ktorý ukáže\, ako efektí
- vne prepojiť obchod\, sklad a výrobu v jednom systéme.\n\nhttps://www.k
- osiceitvalley.sk/events/od-obchodu-az-po-vyrobu
-URL:https://www.kosiceitvalley.sk/events/od-obchodu-az-po-vyrobu
 DTSTART;VALUE=DATE:20261119
 END:VEVENT
 BEGIN:VEVENT
@@ -153,21 +153,6 @@ URL:https://www.kosiceitvalley.sk/events/business-breakfast-ai-for-leaders-
 DTSTART;VALUE=DATE:20261112
 END:VEVENT
 BEGIN:VEVENT
-UID:46f8f7eda441d06314f8fddc44840d8a911e335b@cike-events
-DTSTAMP:20250320T065634Z
-CATEGORIES:ITVALLEY
-SUMMARY:🔵 [ITVALLEY] BUDÚCNOSŤ NETECHNICKÝCH ROLÍ V ÉRE AI
-LOCATION:FPT Slovakia\, Južná trieda 6\, Košice
-DESCRIPTION:AI už dnes mení spôsob\, akým plánujeme projekty\, riadime
-  tímy či prijímame rozhodnutia. Čo to však znamená pre projektových
-  manažérov\, Scrum Masterov\, Product Ownerov a ďalšie netechnické ro
- ly v IT?\n\nhttps://www.kosiceitvalley.sk/events/buducnost-netechnickych-r
- oli-v-ere-ai
-URL:https://www.kosiceitvalley.sk/events/buducnost-netechnickych-roli-v-ere
- -ai
-DTSTART;VALUE=DATE:20261110
-END:VEVENT
-BEGIN:VEVENT
 UID:6c549c86719415a0c5f31262fc239310c16c3585@cike-events
 DTSTAMP:20250721T184549Z
 CATEGORIES:ITVALLEY
@@ -181,6 +166,21 @@ DESCRIPTION:Programovanie. Mentoring. Zábava. Účastníkov čaká intenz
 URL:https://www.kosiceitvalley.sk/events/hackaton
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261112
+END:VEVENT
+BEGIN:VEVENT
+UID:46f8f7eda441d06314f8fddc44840d8a911e335b@cike-events
+DTSTAMP:20250320T065634Z
+CATEGORIES:ITVALLEY
+SUMMARY:🔵 [ITVALLEY] BUDÚCNOSŤ NETECHNICKÝCH ROLÍ V ÉRE AI
+LOCATION:FPT Slovakia\, Južná trieda 6\, Košice
+DESCRIPTION:AI už dnes mení spôsob\, akým plánujeme projekty\, riadime
+  tímy či prijímame rozhodnutia. Čo to však znamená pre projektových
+  manažérov\, Scrum Masterov\, Product Ownerov a ďalšie netechnické ro
+ ly v IT?\n\nhttps://www.kosiceitvalley.sk/events/buducnost-netechnickych-r
+ oli-v-ere-ai
+URL:https://www.kosiceitvalley.sk/events/buducnost-netechnickych-roli-v-ere
+ -ai
+DTSTART;VALUE=DATE:20261110
 END:VEVENT
 BEGIN:VEVENT
 UID:0a473b2dedfced3bf91864ecb99a12c5e1ce4145@cike-events
@@ -404,6 +404,21 @@ URL:https://www.kosiceitvalley.sk/events/lokalne-korene-globalne-moznosti
 DTSTART;VALUE=DATE:20260625
 END:VEVENT
 BEGIN:VEVENT
+UID:227c4211ebd28099caa8d7e30de9b693a8395072@cike-events
+DTSTAMP:20250227T100732Z
+CATEGORIES:ITVALLEY
+SUMMARY:🔵 [ITVALLEY] ESG Awards 2026
+LOCATION:Hotel & Restaurant Resort Barca
+DESCRIPTION:V Košice IT Valley otvárame druhý ročník ocenenia ESG Awar
+ ds\, iniciatívy\, ktorá oceňuje firmy a jednotlivcov významne prispiev
+ ajúcich k udržateľnému rozvoju východného Slovenska a prinášajúci
+ ch výnimočné výsledky v oblasti environmentálnych\, sociálnych a ria
+ diacich aspektov podnikania.\n\nhttps://www.kosiceitvalley.sk/events/esg-a
+ wards-2026
+URL:https://www.kosiceitvalley.sk/events/esg-awards-2026
+DTSTART;VALUE=DATE:20260623
+END:VEVENT
+BEGIN:VEVENT
 UID:f2ed1b5d4dd669198f88f035c96d9b72fea864df@cike-events
 DTSTAMP:20251012T075924Z
 CATEGORIES:ITVALLEY
@@ -417,21 +432,6 @@ DESCRIPTION:Za posledné roky sme úspešne etablovali koncepty Summer Nigh
  ://www.kosiceitvalley.sk/events/summer-night-out-s-kosice-it-valley
 URL:https://www.kosiceitvalley.sk/events/summer-night-out-s-kosice-it-valle
  y
-DTSTART;VALUE=DATE:20260623
-END:VEVENT
-BEGIN:VEVENT
-UID:227c4211ebd28099caa8d7e30de9b693a8395072@cike-events
-DTSTAMP:20250227T100732Z
-CATEGORIES:ITVALLEY
-SUMMARY:🔵 [ITVALLEY] ESG Awards 2026
-LOCATION:Hotel & Restaurant Resort Barca
-DESCRIPTION:V Košice IT Valley otvárame druhý ročník ocenenia ESG Awar
- ds\, iniciatívy\, ktorá oceňuje firmy a jednotlivcov významne prispiev
- ajúcich k udržateľnému rozvoju východného Slovenska a prinášajúci
- ch výnimočné výsledky v oblasti environmentálnych\, sociálnych a ria
- diacich aspektov podnikania.\n\nhttps://www.kosiceitvalley.sk/events/esg-a
- wards-2026
-URL:https://www.kosiceitvalley.sk/events/esg-awards-2026
 DTSTART;VALUE=DATE:20260623
 END:VEVENT
 BEGIN:VEVENT
@@ -1835,30 +1835,6 @@ URL:https://www.kosiceitvalley.sk/events/workshop-pre-zeny-digitalny-market
 DTSTART;VALUE=DATE:20240516
 END:VEVENT
 BEGIN:VEVENT
-UID:d26e7246793067ea8a647eca1f8ca85340fab618@cike-events
-DTSTAMP:20250923T211623Z
-CATEGORIES:AMCHAM
-SUMMARY:🟢 [AMCHAM] AI Has a Face
-LOCATION:Microsoft Teams
-DESCRIPTION:webinar organized by Up Déjeuner\n\nhttps://amcham.sk/events/3
- 755/ai-has-a-face
-URL:https://amcham.sk/events/3755/ai-has-a-face
-DTSTART;VALUE=DATE:20261208
-END:VEVENT
-BEGIN:VEVENT
-UID:c1e6a74923ea988cd602d39e808e80fc0f7f8084@cike-events
-DTSTAMP:20250923T073755Z
-CATEGORIES:AMCHAM
-SUMMARY:🟢 [AMCHAM] AI in Action: From Agentic AI to Secure Business Tran
- sformation
-LOCATION:DoubleTree by Hilton\, Hlavná 1\, Košice
-DESCRIPTION:Business Seminar in Košice\n\nhttps://amcham.sk/events/3747/ai
- -in-action-from-agentic-ai-to-secure-business-transformation
-URL:https://amcham.sk/events/3747/ai-in-action-from-agentic-ai-to-secure-bu
- siness-transformation
-DTSTART;VALUE=DATE:20261208
-END:VEVENT
-BEGIN:VEVENT
 UID:d5c32a66c753b57a083b56910e6fd9928d7533b0@cike-events
 DTSTAMP:20250821T142556Z
 CATEGORIES:AMCHAM
@@ -1902,6 +1878,19 @@ DESCRIPTION:Conference\n\nhttps://amcham.sk/events/3746/energy-digital-conf
  erence-2027
 URL:https://amcham.sk/events/3746/energy-digital-conference-2027
 DTSTART;VALUE=DATE:20260316
+END:VEVENT
+BEGIN:VEVENT
+UID:c1e6a74923ea988cd602d39e808e80fc0f7f8084@cike-events
+DTSTAMP:20250923T073755Z
+CATEGORIES:AMCHAM
+SUMMARY:🟢 [AMCHAM] AI in Action: From Agentic AI to Secure Business Tran
+ sformation
+LOCATION:DoubleTree by Hilton\, Hlavná 1\, Košice
+DESCRIPTION:Business Seminar in Košice\n\nhttps://amcham.sk/events/3747/ai
+ -in-action-from-agentic-ai-to-secure-business-transformation
+URL:https://amcham.sk/events/3747/ai-in-action-from-agentic-ai-to-secure-bu
+ siness-transformation
+DTSTART;VALUE=DATE:20261208
 END:VEVENT
 BEGIN:VEVENT
 UID:41b2e803aad9359f363c77fc577bf888939d4367@cike-events
@@ -2748,35 +2737,6 @@ URL:https://amcham.sk/events/3529/esg-best-practice-sharing-kosice-edition
 DTSTART;VALUE=DATE:20251211
 END:VEVENT
 BEGIN:VEVENT
-UID:aaa6a5ede0c37a27a1ec607ed674539445d85dfa@cike-events
-DTSTAMP:20250805T045004Z
-CATEGORIES:SOPK
-SUMMARY:🟧 [SOPK] Webinár: Colné konanie pri dovoze a vývoze
-DESCRIPTION:Pozývame Vás na odborný vzdelávací webinár Colné konanie
-  pri dovoze a vývoze\, ktorý Vám poskytne praktický návod\, ako sprá
- vne uplatňovať colné a daňové predpisy EÚ\, úspešne realizovať ob
- chodné transakcie a eliminovať [...] \\n\n\nhttps://www.sopk.sk/event/we
- binar-colne-konanie-pri-dovoze-a-vyvoze-3
-URL:https://www.sopk.sk/event/webinar-colne-konanie-pri-dovoze-a-vyvoze-3
-DTSTART:20261208T080000Z
-DTEND:20261208T140000Z
-END:VEVENT
-BEGIN:VEVENT
-UID:0daf8d45f6d24013fb70b97ef028313215bcbd56@cike-events
-DTSTAMP:20251211T030539Z
-CATEGORIES:SOPK
-SUMMARY:🟧 [SOPK] Podnikajme v Grécku: nové obchodné príležitosti
-DESCRIPTION:Pozývame Vás na online webinár Podnikáme v Grécku\, ktorý
-  sa uskutoční 8. decembra 2026 prostredníctvom platformy Zoom. Podujati
- e prinesie aktuálny pohľad na grécky trh\, perspektívne odvetvia aj pr
- aktické skúsenosti slovenskej firmy [...] \\n\n\nhttps://www.sopk.sk/eve
- nt/podnikajme-v-grecku-nove-obchodne-prilezitosti
-URL:https://www.sopk.sk/event/podnikajme-v-grecku-nove-obchodne-prilezitost
- i
-DTSTART:20261208T085000Z
-DTEND:20261208T110000Z
-END:VEVENT
-BEGIN:VEVENT
 UID:0ee9ebc724446745d3869dc5dafcc9c816336596@cike-events
 DTSTAMP:20251027T023339Z
 CATEGORIES:SOPK
@@ -2874,7 +2834,6 @@ CATEGORIES:SOPK
 SUMMARY:🟧 [SOPK] Verejné obstarávanie ako konkurenčná príležitosť
   pre firmy: Praktický sprievodca pre dodávateľov od vyhľadania zákazk
  y po uzatvorenie zmluvy
-LOCATION:Trnavský samosprávny kraj\, Starohájska 10\, Trnava
 DESCRIPTION:Verejné obstarávanie predstavuje pre podnikateľov významný
   obchodný potenciál. Každoročne sa prostredníctvom verejných zákazi
  ek nakupujú tovary\, služby a stavebné práce v hodnote miliárd eur. N
@@ -2910,7 +2869,6 @@ DTSTAMP:20250414T063723Z
 CATEGORIES:SOPK
 SUMMARY:🟧 [SOPK] Majte svoje energie pod kontrolou Koľko vás v skutoč
  nosti stoja energie a kde môžete ušetriť už dnes
-LOCATION:Trnavský samosprávny kraj\, Starohájska 10\, Trnava
 DESCRIPTION:Trnavská regionálna komora SOPK pripravuje odborný prezenčn
  ý seminár zameraný na efektívne riadenie energií vo firmách. Podujat
  ie je určené podnikateľom\, manažérom\, pracovníkom nákupu\, techni
@@ -2945,7 +2903,6 @@ DTSTAMP:20251228T171601Z
 CATEGORIES:SOPK
 SUMMARY:🟧 [SOPK] Ako dostať majiteľa z operatívy a firmu na vyššiu 
  úroveň?
-LOCATION:Trnavský samosprávny kraj\, Starohájska 10\, Trnava
 DESCRIPTION:Ako vybudovať firmu\, ktorá funguje aj bez neustálej prítom
  nosti majiteľa Trnavská regionálna komora SOPK pozýva podnikateľov\, 
  majiteľov firiem a lídrov na odborný seminár zameraný na efektívne r
@@ -2962,7 +2919,6 @@ DTSTAMP:20250314T215451Z
 CATEGORIES:SOPK
 SUMMARY:🟧 [SOPK] 4 piliere riadenia výkonu v praxi: Od jasného zadania
   po výsledok
-LOCATION:Trnavský samosprávny kraj\, Starohájska 10\, Trnava
 DESCRIPTION:Trnavská regionálna komora SOPK pripravuje odborný seminár 
  zameraný na jednu z najväčších výziev súčasného manažmentu – e
  fektívne riadenie výkonu zamestnancov a tímov. Úspech firmy často nez
@@ -2994,7 +2950,6 @@ DTSTAMP:20251107T165844Z
 CATEGORIES:SOPK
 SUMMARY:🟧 [SOPK] INCOTERMS 2020 pod lupou: Čo firmy najčastejšie podc
  eňujú
-LOCATION:Trnavský samosprávny kraj\, Starohájska 10\, Trnava
 DESCRIPTION:Trnavská regionálna komora SOPK pripravuje odborný seminár 
  o pravidlách INCOTERMS 2020 Podnikatelia\, exportéri\, importéri a vše
  tci účastníci obchodných vzťahov budú mať začiatkom roka 2027 prí
@@ -3011,7 +2966,6 @@ DTSTAMP:20251023T064104Z
 CATEGORIES:SOPK
 SUMMARY:🟧 [SOPK] Orientujeme sa v sankciách – Je možný obchod s kra
  jinami\, kde platia odvetvové a cielené reštrikcie a sankcie?
-LOCATION:Trnavský samosprávny kraj\, Starohájska 10\, Trnava
 DESCRIPTION:Trnavská regionálna komora SOPK Vás pozýva na odborný prez
  enčný seminár zameraný na aktuálnu problematiku medzinárodných sank
  cií\, reštriktívnych opatrení a ich dopadov na obchodné vzťahy. V č
@@ -3027,8 +2981,7 @@ BEGIN:VEVENT
 UID:94b4dc84d44cee21968046a770d647b7373384b8@cike-events
 DTSTAMP:20251221T111907Z
 CATEGORIES:SOPK
-SUMMARY:🟧 [SOPK] STYL a KABO / BEAUTY DAYS PRO FEBRUÁR 2027- ZĽAVNENÉ
-  CENY PLOCHY DO 30.11.2026
+SUMMARY:🟧 [SOPK] STYL a KABO / BEAUTY DAYS PRO FEBRUÁR 2027
 DESCRIPTION:Trenčianska regionálna komora SOPK - Sekcia textilného\, ode
  vného\, kožiarskeho a obuvníckeho priemyslu v spolupráci s Veletrhy Br
  no a.s.\, organizuje účasť slovenských subjektov na 68. B2B veľtrhoch
@@ -3046,7 +2999,6 @@ DTSTAMP:20250305T152236Z
 CATEGORIES:SOPK
 SUMMARY:🟧 [SOPK] Vytvorte si vlastného AI asistenta za 3 hodiny – Pra
  ktický workshop pre firmy a podnikateľov
-LOCATION:Trnavský samosprávny kraj\, Starohájska 10\, Trnava
 DESCRIPTION:Umelá inteligencia je dnes súčasťou takmer každej diskusie
   o budúcnosti podnikania. Mnohé firmy už využívajú nástroje ako Cha
  tGPT\, Microsoft Copilot alebo Claude\, no často zostávajú iba pri obč
@@ -3064,7 +3016,6 @@ DTSTAMP:20251010T104532Z
 CATEGORIES:SOPK
 SUMMARY:🟧 [SOPK] CBAM 2027 v praxi – koľko vás bude stáť uhlíkov
  é clo a ako sa pripraviť na nové pravidlá EÚ
-LOCATION:Trnavský samosprávny kraj\, Starohájska 10\, Trnava
 DESCRIPTION:Trnavská regionálna komora SOPK pozýva podnikateľov\, dovoz
  cov\, výrobcov\, finančných manažérov\, pracovníkov nákupu a ďalš
  ích odborníkov na prezenčný seminár CBAM 2027 v praxi\, ktorý sa usk
@@ -3081,7 +3032,6 @@ UID:af06150657c49afa15c0964544d0eec44920d1d2@cike-events
 DTSTAMP:20251211T210841Z
 CATEGORIES:SOPK
 SUMMARY:🟧 [SOPK] Pozvánka: Valné zhromaždenie Trnavskej RK SOPK 2027
-LOCATION:IMPIQ Hotel\, B.S.Timravy 2\, Trnava
 DESCRIPTION:P O Z V Á N K A   Vážený člen Trnavskej regionálnej komo
  ry SOPK\, radi by sme Vás informovali\, že 24. februára 2027 (streda) o
   10:00 hod. sa uskutoční Valné [...] \\n\n\nhttps://www.sopk.sk/event/p
@@ -3112,7 +3062,6 @@ DTSTAMP:20250322T210335Z
 CATEGORIES:SOPK
 SUMMARY:🟧 [SOPK] Pracovný pohovor – ako vybrať správnych ľudí bez
   zbytočných pochybností
-LOCATION:Trnavský samosprávny kraj\, Starohájska 10\, Trnava
 DESCRIPTION:Trnavská regionálna komora SOPK vás pozýva na odborný prez
  enčný seminár zameraný na efektívny nábor zamestnancov a vedenie pra
  covných pohovorov. Seminár je určený majiteľom firiem\, riaditeľom\,
@@ -3130,7 +3079,6 @@ DTSTAMP:20250606T022141Z
 CATEGORIES:SOPK
 SUMMARY:🟧 [SOPK] Elektronické schránky a elektronické doručovanie v 
  praxi – aktuality v roku 2027
-LOCATION:Trnavský samosprávny kraj\, Starohájska 10\, Trnava
 DESCRIPTION:Trnavská regionálna komora SOPK pripravuje odborný seminár 
  zameraný na elektronické schránky\, elektronické doručovanie a pripra
  vované zmeny\, ktoré prinesie rok 2027. Podujatie poskytne účastníkom
@@ -3157,47 +3105,18 @@ BEGIN:VEVENT
 UID:39122f5496a77c707a17b6dbcd4df8317b9cd09b@cike-events
 DTSTAMP:20250205T151542Z
 CATEGORIES:SOPK
-SUMMARY:🟧 [SOPK] Zmena termínu obchodnej misie – Jakarta\, máj 2027
-DESCRIPTION:Zisťujeme predbežný záujem slovenských firiem o obchodnú 
- misiu do Indonézie – Jakarta\, ktorá sa uskutoční v máji 2027. V sp
- olupráci s veľvyslanectvami a partnerskými organizáciami pripravujeme 
- program zahŕňajúci B2B rokovania\, návštevu [...] \\n\n\nhttps://www.
- sopk.sk/event/obchodna-misia-do-indonezie-zistujeme-predbezny-zaujem-firie
- m
+SUMMARY:🟧 [SOPK] Obchodná misia do Indonézie 2027: B2B rokovania a ná
+ všteva veľtrhu Indo Defence Expo
+DESCRIPTION:Vážení podnikatelia\, Trnavská regionálna komora SOPK v sp
+ olupráci s Veľvyslanectvom SR v Jakarte\, Indonézia a Indonézskou ob
+ chodnou komorou Vás srdečne pozývajú na všeobecnú obchodnú misiu do
+  Jakarty v Indonézii. Počas misie Vám bude prezentované [...] \\n\n\n
+ https://www.sopk.sk/event/obchodna-misia-do-indonezie-zistujeme-predbezny-
+ zaujem-firiem
 URL:https://www.sopk.sk/event/obchodna-misia-do-indonezie-zistujeme-predbez
  ny-zaujem-firiem
-DTSTART:20270512T060000Z
-DTEND:20270515T150000Z
-END:VEVENT
-BEGIN:VEVENT
-UID:2fe1f33b0f3b23b47f0c9c48f1ed42a56a39227c@cike-events
-DTSTAMP:20250508T225520Z
-CATEGORIES:SOPK
-SUMMARY:🟧 [SOPK] Seminár: Som obchodník… Predávam?
-DESCRIPTION:Pozývame Vás na odborný prezenčný tréning Som obchodník
- … Predávam?\, ktorý Vám poskytne praktický návod\, ako úspešne vi
- esť obchodné jednanie\, zefektívniť predajné zručnosti a dosiahnuť 
- obchodnú dohodu. Dátum a čas: 4. 11. [...] \\n\n\nhttps://www.sopk.sk/e
- vent/seminar-som-obchodnik-predavam
-URL:https://www.sopk.sk/event/seminar-som-obchodnik-predavam
-DTSTART:20261104T080000Z
-DTEND:20261104T150000Z
-END:VEVENT
-BEGIN:VEVENT
-UID:a36fa36dda9d6907b805617d90e638731ab34f73@cike-events
-DTSTAMP:20250317T140441Z
-CATEGORIES:SOPK
-SUMMARY:🟧 [SOPK] 10 tipov\, ako budovať dôveryhodnosť produktu / slu
- žby v online svete
-DESCRIPTION:Banskobystrická regionálna komora SOPK Vás pozýva na semin
- ár „10 tipov\, ako budovať dôveryhodnosť produktu / služby v online
-  svete“\, ktorý sa bude konať  dňa 05. novembra 2026 od 9.00h do 12.
- 00h. [...] \\n\n\nhttps://www.sopk.sk/event/10-tipov-ako-budovat-doveryhod
- nost-produktu-sluzby-v-online-svete
-URL:https://www.sopk.sk/event/10-tipov-ako-budovat-doveryhodnost-produktu-s
- luzby-v-online-svete
-DTSTART:20261105T080000Z
-DTEND:20261105T110000Z
+DTSTART:20270510T060000Z
+DTEND:20270516T150000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:270b0174768114c4aa56402d73fdc2264757b78d@cike-events
@@ -3346,35 +3265,33 @@ DTSTART:20261203T070000Z
 DTEND:20261203T130000Z
 END:VEVENT
 BEGIN:VEVENT
-UID:df4fc02d5bdd368f744ded9c7c573ab2ee45644f@cike-events
-DTSTAMP:20250220T074924Z
+UID:aaa6a5ede0c37a27a1ec607ed674539445d85dfa@cike-events
+DTSTAMP:20250805T045004Z
 CATEGORIES:SOPK
-SUMMARY:🟧 [SOPK] Webinár: ESG – Aktuálny stav legislatívy\, vzťah 
- banka – klient a nové garančné nástroje s možnosťou grantov
-DESCRIPTION:Pozývame Vás na odborný webinár venovaný aktuálnym témam
-  v oblasti udržateľnosti a financovania podnikov: ESG – Aktuálny stav
-  legislatívy\, vzťah banka – klient a nové garančné nástroje. Dát
- um a čas: 7.10.2026 [...] \\n\n\nhttps://www.sopk.sk/event/webinar-esg-ak
- tualny-stav-legislativy-vztah-banka-klient-a-nove-garancne-nastroje-s-mozn
- ostou-grantov
-URL:https://www.sopk.sk/event/webinar-esg-aktualny-stav-legislativy-vztah-b
- anka-klient-a-nove-garancne-nastroje-s-moznostou-grantov
-DTSTART:20261007T070000Z
-DTEND:20261007T090000Z
+SUMMARY:🟧 [SOPK] Webinár: Colné konanie pri dovoze a vývoze
+DESCRIPTION:Pozývame Vás na odborný vzdelávací webinár Colné konanie
+  pri dovoze a vývoze\, ktorý Vám poskytne praktický návod\, ako sprá
+ vne uplatňovať colné a daňové predpisy EÚ\, úspešne realizovať ob
+ chodné transakcie a eliminovať [...] \\n\n\nhttps://www.sopk.sk/event/we
+ binar-colne-konanie-pri-dovoze-a-vyvoze-3
+URL:https://www.sopk.sk/event/webinar-colne-konanie-pri-dovoze-a-vyvoze-3
+DTSTART:20261208T080000Z
+DTEND:20261208T140000Z
 END:VEVENT
 BEGIN:VEVENT
-UID:4773de5cd27ef18def219935594a0edbe8203fa3@cike-events
-DTSTAMP:20250811T194201Z
+UID:0daf8d45f6d24013fb70b97ef028313215bcbd56@cike-events
+DTSTAMP:20251211T030539Z
 CATEGORIES:SOPK
-SUMMARY:🟧 [SOPK] workshop – program budovania kapacít LEADER-CE
-DESCRIPTION:Pozývame Vás zapojiť sa do programu budovania kapacít proje
- ktu LEADER-CE Projekt LEADER-CE podporuje digitálnu transformáciu organi
- zácií sociálnej ekonomiky vo vidieckych oblastiach strednej Európy. Ke
- ďže tieto regióny majú svoje špecifiká\, pripravili sme [...] \\n\n\
- nhttps://www.sopk.sk/event/workshop-digitalna-transformacia
-URL:https://www.sopk.sk/event/workshop-digitalna-transformacia
-DTSTART:20261007T220000Z
-DTEND:20261008T215959Z
+SUMMARY:🟧 [SOPK] Podnikajme v Grécku: nové obchodné príležitosti
+DESCRIPTION:Pozývame Vás na online webinár Podnikáme v Grécku\, ktorý
+  sa uskutoční 8. decembra 2026 prostredníctvom platformy Zoom. Podujati
+ e prinesie aktuálny pohľad na grécky trh\, perspektívne odvetvia aj pr
+ aktické skúsenosti slovenskej firmy [...] \\n\n\nhttps://www.sopk.sk/eve
+ nt/podnikajme-v-grecku-nove-obchodne-prilezitosti
+URL:https://www.sopk.sk/event/podnikajme-v-grecku-nove-obchodne-prilezitost
+ i
+DTSTART:20261208T085000Z
+DTEND:20261208T110000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:1f46999267e387d67cdcaa0060abaaff1af55311@cike-events
@@ -3535,37 +3452,34 @@ DTSTART:20261103T080000Z
 DTEND:20261103T140000Z
 END:VEVENT
 BEGIN:VEVENT
-UID:2762250538395d7842d34d91dbc4f0824bc3163d@cike-events
-DTSTAMP:20250611T054207Z
+UID:2fe1f33b0f3b23b47f0c9c48f1ed42a56a39227c@cike-events
+DTSTAMP:20250508T225520Z
 CATEGORIES:SOPK
-SUMMARY:🟧 [SOPK] Prvá krajská podnikateľská akadémia Košického kr
- aja
-DESCRIPTION:Štartuje Krajská podnikateľská akadémia: Posuňte svoje po
- dnikanie na nový level\, zvýšte tržby a získajte nových zákazníkov
-  Máte v hlave odvážny podnikateľský nápad\, ktorému chýba finálny
-  štartovací impulz? Alebo už vediete vlastnú [...] \\n\n\nhttps://www.
- sopk.sk/event/prva-krajska-podnikatelska-akademia-kosickeho-kraja
-URL:https://www.sopk.sk/event/prva-krajska-podnikatelska-akademia-kosickeho
- -kraja
-DTSTART:20260906T220000Z
-DTEND:20261003T215959Z
+SUMMARY:🟧 [SOPK] Seminár: Som obchodník… Predávam?
+DESCRIPTION:Pozývame Vás na odborný prezenčný tréning Som obchodník
+ … Predávam?\, ktorý Vám poskytne praktický návod\, ako úspešne vi
+ esť obchodné jednanie\, zefektívniť predajné zručnosti a dosiahnuť 
+ obchodnú dohodu. Dátum a čas: 4. 11. [...] \\n\n\nhttps://www.sopk.sk/e
+ vent/seminar-som-obchodnik-predavam
+URL:https://www.sopk.sk/event/seminar-som-obchodnik-predavam
+DTSTART:20261104T080000Z
+DTEND:20261104T150000Z
 END:VEVENT
 BEGIN:VEVENT
-UID:50b8cf21e393704db130a5cabbf32dd5beb281f2@cike-events
-DTSTAMP:20250908T022303Z
+UID:a36fa36dda9d6907b805617d90e638731ab34f73@cike-events
+DTSTAMP:20250317T140441Z
 CATEGORIES:SOPK
-SUMMARY:🟧 [SOPK] SMART FUNDING FORUM: Úverový nástroj\, financovanie 
- sociálnych inovácií a regionálneho ekosystému
-DESCRIPTION:Inovačné partnerské centrum v spolupráci so Slovenskou obch
- odnou a priemyselnou komorou (SOPK)\, Slovenskou sporiteľnou (SLSP) a Min
- isterstvom práce\, sociálnych vecí a rodiny SR Vás srdečne pozýva na
-  workshop SMART FUNDING FORUM: Úverový [...] \\n\n\nhttps://www.sopk.sk
- /event/smart-funding-forum-uverovy-nastroj-financovanie-socialnych-inovaci
- i-a-regionalneho-ekosystemu
-URL:https://www.sopk.sk/event/smart-funding-forum-uverovy-nastroj-financova
- nie-socialnych-inovacii-a-regionalneho-ekosystemu
-DTSTART:20260909T063000Z
-DTEND:20260909T103000Z
+SUMMARY:🟧 [SOPK] 10 tipov\, ako budovať dôveryhodnosť produktu / slu
+ žby v online svete
+DESCRIPTION:Banskobystrická regionálna komora SOPK Vás pozýva na semin
+ ár „10 tipov\, ako budovať dôveryhodnosť produktu / služby v online
+  svete“\, ktorý sa bude konať  dňa 05. novembra 2026 od 9.00h do 12.
+ 00h. [...] \\n\n\nhttps://www.sopk.sk/event/10-tipov-ako-budovat-doveryhod
+ nost-produktu-sluzby-v-online-svete
+URL:https://www.sopk.sk/event/10-tipov-ako-budovat-doveryhodnost-produktu-s
+ luzby-v-online-svete
+DTSTART:20261105T080000Z
+DTEND:20261105T110000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:1660dc67edb0d9aa7075dfed09216f8639d7c015@cike-events
@@ -3723,34 +3637,35 @@ DTSTART:20261006T220000Z
 DTEND:20261009T215959Z
 END:VEVENT
 BEGIN:VEVENT
-UID:933ed7f5b0b3ff69c5c4bc229e178cb96915b405@cike-events
-DTSTAMP:20250914T145634Z
+UID:df4fc02d5bdd368f744ded9c7c573ab2ee45644f@cike-events
+DTSTAMP:20250220T074924Z
 CATEGORIES:SOPK
-SUMMARY:🟧 [SOPK] webinár – Daňovo-odvodová optimalizácia + mikrood
- vody
-DESCRIPTION:Nitrianska regionálna komora SOPK Vás 17.6.2026 od 09:00 - 14
- :30 hod pozýva na webinár - Daňovo-odvodová optimalizácia + mikroodvo
- dy kód: 20260617 Lektor: RNDr. Jozef Mihál Čas: 9:00 – 14:30  (v tom
-  [...] \\n\n\nhttps://www.sopk.sk/event/webinar-danovo-odvodova-optimaliza
- cia-mikroodvody-2
-URL:https://www.sopk.sk/event/webinar-danovo-odvodova-optimalizacia-mikrood
- vody-2
-DTSTART:20260617T070000Z
-DTEND:20260617T123000Z
+SUMMARY:🟧 [SOPK] Webinár: ESG – Aktuálny stav legislatívy\, vzťah 
+ banka – klient a nové garančné nástroje s možnosťou grantov
+DESCRIPTION:Pozývame Vás na odborný webinár venovaný aktuálnym témam
+  v oblasti udržateľnosti a financovania podnikov: ESG – Aktuálny stav
+  legislatívy\, vzťah banka – klient a nové garančné nástroje. Dát
+ um a čas: 7.10.2026 [...] \\n\n\nhttps://www.sopk.sk/event/webinar-esg-ak
+ tualny-stav-legislativy-vztah-banka-klient-a-nove-garancne-nastroje-s-mozn
+ ostou-grantov
+URL:https://www.sopk.sk/event/webinar-esg-aktualny-stav-legislativy-vztah-b
+ anka-klient-a-nove-garancne-nastroje-s-moznostou-grantov
+DTSTART:20261007T070000Z
+DTEND:20261007T090000Z
 END:VEVENT
 BEGIN:VEVENT
-UID:2889dcf05bb176ec5cb35d2f8a069718e58e9562@cike-events
-DTSTAMP:20250717T163743Z
+UID:4773de5cd27ef18def219935594a0edbe8203fa3@cike-events
+DTSTAMP:20250811T194201Z
 CATEGORIES:SOPK
-SUMMARY:🟧 [SOPK] Seminár: Bude vaša firma o 5 rokov stále fungovať?
-DESCRIPTION:Na seminári „Bude vaša firma o 5 rokov stále fungovať?“
- sa pozrieme na to\, ako robiť rozhodnutia dnes tak\, aby vaša firma nepr
- ežívala od mesiaca k mesiacu\, ale mala jasný smer aj [...] \\n\n\nhttp
- s://www.sopk.sk/event/seminar-bude-vasa-firma-o-5-rokov-stale-fungovat
-URL:https://www.sopk.sk/event/seminar-bude-vasa-firma-o-5-rokov-stale-fungo
- vat
-DTSTART:20260617T080000Z
-DTEND:20260617T110000Z
+SUMMARY:🟧 [SOPK] workshop – program budovania kapacít LEADER-CE
+DESCRIPTION:Pozývame Vás zapojiť sa do programu budovania kapacít proje
+ ktu LEADER-CE Projekt LEADER-CE podporuje digitálnu transformáciu organi
+ zácií sociálnej ekonomiky vo vidieckych oblastiach strednej Európy. Ke
+ ďže tieto regióny majú svoje špecifiká\, pripravili sme [...] \\n\n\
+ nhttps://www.sopk.sk/event/workshop-digitalna-transformacia
+URL:https://www.sopk.sk/event/workshop-digitalna-transformacia
+DTSTART:20261007T220000Z
+DTEND:20261008T215959Z
 END:VEVENT
 BEGIN:VEVENT
 UID:9f906ba33f0f982c21928199d542eb8d7c472e98@cike-events
@@ -3907,30 +3822,37 @@ DTSTART:20260830T220000Z
 DTEND:20260904T215959Z
 END:VEVENT
 BEGIN:VEVENT
-UID:992faf22f7f0589d0dfac22c4f71d08cf57ee11e@cike-events
-DTSTAMP:20250914T112903Z
+UID:2762250538395d7842d34d91dbc4f0824bc3163d@cike-events
+DTSTAMP:20250611T054207Z
 CATEGORIES:SOPK
-SUMMARY:🟧 [SOPK] webinár – Pracovná zmluva a pracovný čas
-DESCRIPTION:Nitrianska regionálna komora SOPK Vás 26.5.2026 od 09:00 - 13
- :30 hod pozýva na webinár – Pracovná zmluva a pracovný čas kód:20
- 260526   Lektor: RNDr. Jozef Mihál Čas: 9:00 – 13:30  (v tom 30 [..
- .] \\n\n\nhttps://www.sopk.sk/event/webinar-pracovna-zmluva-a-pracovny-cas
-URL:https://www.sopk.sk/event/webinar-pracovna-zmluva-a-pracovny-cas
-DTSTART:20260526T070000Z
-DTEND:20260526T113000Z
+SUMMARY:🟧 [SOPK] Prvá krajská podnikateľská akadémia Košického kr
+ aja
+DESCRIPTION:Štartuje Krajská podnikateľská akadémia: Posuňte svoje po
+ dnikanie na nový level\, zvýšte tržby a získajte nových zákazníkov
+  Máte v hlave odvážny podnikateľský nápad\, ktorému chýba finálny
+  štartovací impulz? Alebo už vediete vlastnú [...] \\n\n\nhttps://www.
+ sopk.sk/event/prva-krajska-podnikatelska-akademia-kosickeho-kraja
+URL:https://www.sopk.sk/event/prva-krajska-podnikatelska-akademia-kosickeho
+ -kraja
+DTSTART:20260906T220000Z
+DTEND:20261003T215959Z
 END:VEVENT
 BEGIN:VEVENT
-UID:2922a1c6e37d5450dab837453683623194c26a26@cike-events
-DTSTAMP:20250524T125021Z
+UID:50b8cf21e393704db130a5cabbf32dd5beb281f2@cike-events
+DTSTAMP:20250908T022303Z
 CATEGORIES:SOPK
-SUMMARY:🟧 [SOPK] webinár – Dovolenka a prekážky v práci
-DESCRIPTION:Nitrianska regionálna komora SOPK Vás 27.5.26 od 09:00 - 13:3
- 0 hod pozýva na webinár – Dovolenka a prekážky v práci kód:2026052
- 7  Lektor: RNDr. Jozef Mihál Čas: 9:00 – 13:30  (v tom 30 [...] \\n
- \n\nhttps://www.sopk.sk/event/webinar-dovolenka-a-prekazky-v-praci
-URL:https://www.sopk.sk/event/webinar-dovolenka-a-prekazky-v-praci
-DTSTART:20260527T070000Z
-DTEND:20260527T113000Z
+SUMMARY:🟧 [SOPK] SMART FUNDING FORUM: Úverový nástroj\, financovanie 
+ sociálnych inovácií a regionálneho ekosystému
+DESCRIPTION:Inovačné partnerské centrum v spolupráci so Slovenskou obch
+ odnou a priemyselnou komorou (SOPK)\, Slovenskou sporiteľnou (SLSP) a Min
+ isterstvom práce\, sociálnych vecí a rodiny SR Vás srdečne pozýva na
+  workshop SMART FUNDING FORUM: Úverový [...] \\n\n\nhttps://www.sopk.sk
+ /event/smart-funding-forum-uverovy-nastroj-financovanie-socialnych-inovaci
+ i-a-regionalneho-ekosystemu
+URL:https://www.sopk.sk/event/smart-funding-forum-uverovy-nastroj-financova
+ nie-socialnych-inovacii-a-regionalneho-ekosystemu
+DTSTART:20260909T063000Z
+DTEND:20260909T103000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:7527597c95056b4bd57f373b6923b476e1dfeac8@cike-events
@@ -4090,34 +4012,34 @@ DTSTART:20260617T070000Z
 DTEND:20260617T120000Z
 END:VEVENT
 BEGIN:VEVENT
-UID:2c8e3811a24a6b36ea63804453a8f02037872914@cike-events
-DTSTAMP:20250619T004243Z
+UID:933ed7f5b0b3ff69c5c4bc229e178cb96915b405@cike-events
+DTSTAMP:20250914T145634Z
 CATEGORIES:SOPK
-SUMMARY:🟧 [SOPK] EU Business Hub @ ENVEX 2026 v Soule
-DESCRIPTION:Staňte sa súčasťou EU Business Hub @ ENVEX 2026 v Soule! 18
- . – 22. máj 2026 Chcete rozšíriť svoje podnikanie do Ázie a predsta
- viť svoje technológie na jednom z najväčších environmentálnych [...
- ] \\n\n\nhttps://www.sopk.sk/event/eu-business-hub-envex-2026-v-soule
-URL:https://www.sopk.sk/event/eu-business-hub-envex-2026-v-soule
-DTSTART:20260518T060000Z
-DTEND:20260522T150000Z
+SUMMARY:🟧 [SOPK] webinár – Daňovo-odvodová optimalizácia + mikrood
+ vody
+DESCRIPTION:Nitrianska regionálna komora SOPK Vás 17.6.2026 od 09:00 - 14
+ :30 hod pozýva na webinár - Daňovo-odvodová optimalizácia + mikroodvo
+ dy kód: 20260617 Lektor: RNDr. Jozef Mihál Čas: 9:00 – 14:30  (v tom
+  [...] \\n\n\nhttps://www.sopk.sk/event/webinar-danovo-odvodova-optimaliza
+ cia-mikroodvody-2
+URL:https://www.sopk.sk/event/webinar-danovo-odvodova-optimalizacia-mikrood
+ vody-2
+DTSTART:20260617T070000Z
+DTEND:20260617T123000Z
 END:VEVENT
 BEGIN:VEVENT
-UID:1640859716eb14a3a951992df44e37891f7662cc@cike-events
-DTSTAMP:20250807T024238Z
+UID:2889dcf05bb176ec5cb35d2f8a069718e58e9562@cike-events
+DTSTAMP:20250717T163743Z
 CATEGORIES:SOPK
-SUMMARY:🟧 [SOPK] Odborná diskusia: SKRYTÉ POKLADY NAŠICH FIRIEM – O
- d inšpirácie k praxi
-DESCRIPTION:Pozývame vás na pokračovanie podujatia Skryté poklady na
- šich firiem\, ktoré podporuje udržateľnosť v zmysle RE-USE\, teda ZU
- ŽITKUJ. ​Ide o priestor\, kde spoločne hľadáme nové využitie pre 
- odpady vznikajúce vo firmách\, s cieľom podporiť cirkularitu a [...] \
- \n\n\nhttps://www.sopk.sk/event/odborna-diskusia-skryte-poklady-nasich-fir
- iem-od-inspiracie-k-praxi
-URL:https://www.sopk.sk/event/odborna-diskusia-skryte-poklady-nasich-firiem
- -od-inspiracie-k-praxi
-DTSTART:20260519T070000Z
-DTEND:20260519T090000Z
+SUMMARY:🟧 [SOPK] Seminár: Bude vaša firma o 5 rokov stále fungovať?
+DESCRIPTION:Na seminári „Bude vaša firma o 5 rokov stále fungovať?“
+ sa pozrieme na to\, ako robiť rozhodnutia dnes tak\, aby vaša firma nepr
+ ežívala od mesiaca k mesiacu\, ale mala jasný smer aj [...] \\n\n\nhttp
+ s://www.sopk.sk/event/seminar-bude-vasa-firma-o-5-rokov-stale-fungovat
+URL:https://www.sopk.sk/event/seminar-bude-vasa-firma-o-5-rokov-stale-fungo
+ vat
+DTSTART:20260617T080000Z
+DTEND:20260617T110000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:143ae48d169038921db7ff5d4b9f964950dbbc66@cike-events
@@ -4273,35 +4195,30 @@ DTSTART:20260525T220000Z
 DTEND:20260527T215959Z
 END:VEVENT
 BEGIN:VEVENT
-UID:e13792f54afad81cbbf394930a5ce0834db5d7c0@cike-events
-DTSTAMP:20250304T082203Z
+UID:992faf22f7f0589d0dfac22c4f71d08cf57ee11e@cike-events
+DTSTAMP:20250914T112903Z
 CATEGORIES:SOPK
-SUMMARY:🟧 [SOPK] Kurz: Speak like a leader. Ako sa efektívne prezentova
- ť a predstaviť sa v biznise tak\, aby si nás druhí zapamätali
-DESCRIPTION:V spolupráci so Zdužením podnikateliek a manažérok Vás po
- zývame na kurz: Speak like a leader. Ako sa efektívne prezentovať a pre
- dstaviť sa v biznise tak\, aby si nás druhí zapamätali Dátum [...] \\
- n\n\nhttps://www.sopk.sk/event/kurz-speak-like-a-leader-ako-sa-efektivne-p
- rezentovat-a-predstavit-sa-v-biznise-tak-aby-si-nas-druhi-zapamatali
-URL:https://www.sopk.sk/event/kurz-speak-like-a-leader-ako-sa-efektivne-pre
- zentovat-a-predstavit-sa-v-biznise-tak-aby-si-nas-druhi-zapamatali
-DTSTART:20260324T080000Z
-DTEND:20260324T130000Z
+SUMMARY:🟧 [SOPK] webinár – Pracovná zmluva a pracovný čas
+DESCRIPTION:Nitrianska regionálna komora SOPK Vás 26.5.2026 od 09:00 - 13
+ :30 hod pozýva na webinár – Pracovná zmluva a pracovný čas kód:20
+ 260526   Lektor: RNDr. Jozef Mihál Čas: 9:00 – 13:30  (v tom 30 [..
+ .] \\n\n\nhttps://www.sopk.sk/event/webinar-pracovna-zmluva-a-pracovny-cas
+URL:https://www.sopk.sk/event/webinar-pracovna-zmluva-a-pracovny-cas
+DTSTART:20260526T070000Z
+DTEND:20260526T113000Z
 END:VEVENT
 BEGIN:VEVENT
-UID:e846fdbbfa578a01ea4ddd26314f917b528045c8@cike-events
-DTSTAMP:20250224T214502Z
+UID:2922a1c6e37d5450dab837453683623194c26a26@cike-events
+DTSTAMP:20250524T125021Z
 CATEGORIES:SOPK
-SUMMARY:🟧 [SOPK] Health Tech Hub Styria 2026
-LOCATION:Graz
-DESCRIPTION:Pozývame vás na podujatie\, ktoré bude spájať popredných 
- odborníkov\, výskumníkov\, startupy a investorov z celej Európy\, s ci
- eľom spoločnej komunikácie\, ako technológie\, dáta a ľudská vynali
- ezavosť formujú budúcnosť zdravotníctva. Dátum konania: 25. [...] \
- \n\n\nhttps://www.sopk.sk/event/health-tech-hub-styria-2026
-URL:https://www.sopk.sk/event/health-tech-hub-styria-2026
-DTSTART:20260324T230000Z
-DTEND:20260326T225959Z
+SUMMARY:🟧 [SOPK] webinár – Dovolenka a prekážky v práci
+DESCRIPTION:Nitrianska regionálna komora SOPK Vás 27.5.26 od 09:00 - 13:3
+ 0 hod pozýva na webinár – Dovolenka a prekážky v práci kód:2026052
+ 7  Lektor: RNDr. Jozef Mihál Čas: 9:00 – 13:30  (v tom 30 [...] \\n
+ \n\nhttps://www.sopk.sk/event/webinar-dovolenka-a-prekazky-v-praci
+URL:https://www.sopk.sk/event/webinar-dovolenka-a-prekazky-v-praci
+DTSTART:20260527T070000Z
+DTEND:20260527T113000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:febfa3437a047d577b8a3a553ffe055c9372e692@cike-events
@@ -4462,5 +4379,35 @@ URL:https://www.sopk.sk/event/seminar-buducnost-vasho-biznisu-ako-robit-roz
  hodnutia-dnes-aby-ste-boli-uspesni-aj-o-5-rokov
 DTSTART:20260514T080000Z
 DTEND:20260514T110000Z
+END:VEVENT
+BEGIN:VEVENT
+UID:2c8e3811a24a6b36ea63804453a8f02037872914@cike-events
+DTSTAMP:20250619T004243Z
+CATEGORIES:SOPK
+SUMMARY:🟧 [SOPK] EU Business Hub @ ENVEX 2026 v Soule
+DESCRIPTION:Staňte sa súčasťou EU Business Hub @ ENVEX 2026 v Soule! 18
+ . – 22. máj 2026 Chcete rozšíriť svoje podnikanie do Ázie a predsta
+ viť svoje technológie na jednom z najväčších environmentálnych [...
+ ] \\n\n\nhttps://www.sopk.sk/event/eu-business-hub-envex-2026-v-soule
+URL:https://www.sopk.sk/event/eu-business-hub-envex-2026-v-soule
+DTSTART:20260518T060000Z
+DTEND:20260522T150000Z
+END:VEVENT
+BEGIN:VEVENT
+UID:1640859716eb14a3a951992df44e37891f7662cc@cike-events
+DTSTAMP:20250807T024238Z
+CATEGORIES:SOPK
+SUMMARY:🟧 [SOPK] Odborná diskusia: SKRYTÉ POKLADY NAŠICH FIRIEM – O
+ d inšpirácie k praxi
+DESCRIPTION:Pozývame vás na pokračovanie podujatia Skryté poklady na
+ šich firiem\, ktoré podporuje udržateľnosť v zmysle RE-USE\, teda ZU
+ ŽITKUJ. ​Ide o priestor\, kde spoločne hľadáme nové využitie pre 
+ odpady vznikajúce vo firmách\, s cieľom podporiť cirkularitu a [...] \
+ \n\n\nhttps://www.sopk.sk/event/odborna-diskusia-skryte-poklady-nasich-fir
+ iem-od-inspiracie-k-praxi
+URL:https://www.sopk.sk/event/odborna-diskusia-skryte-poklady-nasich-firiem
+ -od-inspiracie-k-praxi
+DTSTART:20260519T070000Z
+DTEND:20260519T090000Z
 END:VEVENT
 END:VCALENDAR
