@@ -37,12 +37,28 @@ URL:https://www.kosiceitvalley.sk/events/zeny-v-it-beseda-s-luciou-hustatyo
 DTSTART;VALUE=DATE:20261215
 END:VEVENT
 BEGIN:VEVENT
+UID:8aca8b0180ffc46d6abed00d4976297e74d52b9e@cike-events
+DTSTAMP:20250724T170244Z
+CATEGORIES:ITVALLEY
+SUMMARY:🔵 [ITVALLEY] AI v službách a zákazníckej skúsenosti
+LOCATION:TBD\, Košice
+DESCRIPTION:Ako využiť umelú inteligenciu na zlepšenie zákazníckej sk
+ úsenosti a zefektívnenie firemných procesov? Konferencia prinesie prakt
+ ické príklady\, aktuálne trendy\, výsledky prieskumov a reálne skúse
+ nosti firiem s implementáciou AI v oblasti služieb a starostlivosti o z
+ ákazníka.\n\nhttps://www.kosiceitvalley.sk/events/ai-v-sluzbach-a-zakazn
+ ickej-skusenosti
+URL:https://www.kosiceitvalley.sk/events/ai-v-sluzbach-a-zakaznickej-skusen
+ osti
+DTSTART;VALUE=DATE:20270210
+END:VEVENT
+BEGIN:VEVENT
 UID:cdb36ad85823dff904ab1c62d3e68c45cdb25278@cike-events
 DTSTAMP:20250402T163432Z
 CATEGORIES:ITVALLEY
 SUMMARY:🔵 [ITVALLEY] Zborovňa 5
-LOCATION:Moldavská cesta 3769/8B\, 040 11 Košice - Deutsche Telekom IT So
- lutions Slovakia
+LOCATION:Moldavská cesta 3769/8B\, Deutsche Telekom IT Solutions Slovakia\
+ , Košice
 DESCRIPTION:Už po piatykrát otvoríme dvere Zborovne\, konferencie\, ktor
  á spája pedagógov\, odborníkov zo vzdelávacieho prostredia a inšpira
  tívne osobnosti\, ktorým záleží na budúcnosti vzdelávania.\n\nhttps
@@ -404,21 +420,6 @@ URL:https://www.kosiceitvalley.sk/events/lokalne-korene-globalne-moznosti
 DTSTART;VALUE=DATE:20260625
 END:VEVENT
 BEGIN:VEVENT
-UID:227c4211ebd28099caa8d7e30de9b693a8395072@cike-events
-DTSTAMP:20250227T100732Z
-CATEGORIES:ITVALLEY
-SUMMARY:🔵 [ITVALLEY] ESG Awards 2026
-LOCATION:Hotel & Restaurant Resort Barca
-DESCRIPTION:V Košice IT Valley otvárame druhý ročník ocenenia ESG Awar
- ds\, iniciatívy\, ktorá oceňuje firmy a jednotlivcov významne prispiev
- ajúcich k udržateľnému rozvoju východného Slovenska a prinášajúci
- ch výnimočné výsledky v oblasti environmentálnych\, sociálnych a ria
- diacich aspektov podnikania.\n\nhttps://www.kosiceitvalley.sk/events/esg-a
- wards-2026
-URL:https://www.kosiceitvalley.sk/events/esg-awards-2026
-DTSTART;VALUE=DATE:20260623
-END:VEVENT
-BEGIN:VEVENT
 UID:f2ed1b5d4dd669198f88f035c96d9b72fea864df@cike-events
 DTSTAMP:20251012T075924Z
 CATEGORIES:ITVALLEY
@@ -432,6 +433,21 @@ DESCRIPTION:Za posledné roky sme úspešne etablovali koncepty Summer Nigh
  ://www.kosiceitvalley.sk/events/summer-night-out-s-kosice-it-valley
 URL:https://www.kosiceitvalley.sk/events/summer-night-out-s-kosice-it-valle
  y
+DTSTART;VALUE=DATE:20260623
+END:VEVENT
+BEGIN:VEVENT
+UID:227c4211ebd28099caa8d7e30de9b693a8395072@cike-events
+DTSTAMP:20250227T100732Z
+CATEGORIES:ITVALLEY
+SUMMARY:🔵 [ITVALLEY] ESG Awards 2026
+LOCATION:Hotel & Restaurant Resort Barca
+DESCRIPTION:V Košice IT Valley otvárame druhý ročník ocenenia ESG Awar
+ ds\, iniciatívy\, ktorá oceňuje firmy a jednotlivcov významne prispiev
+ ajúcich k udržateľnému rozvoju východného Slovenska a prinášajúci
+ ch výnimočné výsledky v oblasti environmentálnych\, sociálnych a ria
+ diacich aspektov podnikania.\n\nhttps://www.kosiceitvalley.sk/events/esg-a
+ wards-2026
+URL:https://www.kosiceitvalley.sk/events/esg-awards-2026
 DTSTART;VALUE=DATE:20260623
 END:VEVENT
 BEGIN:VEVENT
@@ -503,6 +519,22 @@ URL:https://www.kosiceitvalley.sk/events/kasv-slavnostne-odovzdavanie-diplo
 DTSTART;VALUE=DATE:20260612
 END:VEVENT
 BEGIN:VEVENT
+UID:40130c11382592cee13a94bffeaa810837fece79@cike-events
+DTSTAMP:20250922T105630Z
+CATEGORIES:ITVALLEY
+SUMMARY:🔵 [ITVALLEY] Focus Groups: Budúcnosť je automotive
+LOCATION:UVP Technicom
+DESCRIPTION:V spolupráci s Business Košice po konferencii dňa 9.6.2026 n
+ adviažeme na diskusiu pracovným stretnutím\, ktorého cieľom je premen
+ iť idey na konkrétne kroky. Formát troch facilitovaných workshopov pri
+ nesie priestor na hlbšiu spoluprácu\, výmenu skúseností a návrh rie
+ šení pre budúcnosť regiónu.\n\nhttps://www.kosiceitvalley.sk/events/f
+ ocus-groups-buducnost-je-automotive
+URL:https://www.kosiceitvalley.sk/events/focus-groups-buducnost-je-automoti
+ ve
+DTSTART;VALUE=DATE:20260609
+END:VEVENT
+BEGIN:VEVENT
 UID:9d34d1d055cf416785b510116a32ef8a6a0ff349@cike-events
 DTSTAMP:20250913T094249Z
 CATEGORIES:ITVALLEY
@@ -517,22 +549,6 @@ DESCRIPTION:Finále projektu Lab IT Creativity 5 prinesie deň plný techno
  neho ročníka.\n\nhttps://www.kosiceitvalley.sk/events/finale-lab-it-crea
  tivity-5
 URL:https://www.kosiceitvalley.sk/events/finale-lab-it-creativity-5
-DTSTART;VALUE=DATE:20260609
-END:VEVENT
-BEGIN:VEVENT
-UID:40130c11382592cee13a94bffeaa810837fece79@cike-events
-DTSTAMP:20250922T105630Z
-CATEGORIES:ITVALLEY
-SUMMARY:🔵 [ITVALLEY] Focus Groups: Budúcnosť je automotive
-LOCATION:UVP Technicom
-DESCRIPTION:V spolupráci s Business Košice po konferencii dňa 9.6.2026 n
- adviažeme na diskusiu pracovným stretnutím\, ktorého cieľom je premen
- iť idey na konkrétne kroky. Formát troch facilitovaných workshopov pri
- nesie priestor na hlbšiu spoluprácu\, výmenu skúseností a návrh rie
- šení pre budúcnosť regiónu.\n\nhttps://www.kosiceitvalley.sk/events/f
- ocus-groups-buducnost-je-automotive
-URL:https://www.kosiceitvalley.sk/events/focus-groups-buducnost-je-automoti
- ve
 DTSTART;VALUE=DATE:20260609
 END:VEVENT
 BEGIN:VEVENT
@@ -599,6 +615,20 @@ URL:https://www.kosiceitvalley.sk/events/eduscrum-pre-pedagogov
 DTSTART;VALUE=DATE:20260602
 END:VEVENT
 BEGIN:VEVENT
+UID:fee27543a5bb92b00f028e05af338a5ea8363de0@cike-events
+DTSTAMP:20250721T204759Z
+CATEGORIES:ITVALLEY
+SUMMARY:🔵 [ITVALLEY] SARIO Business Day 2026 v Košiciach
+LOCATION:Kongres hotel Roca\, Košice
+DESCRIPTION:Dňa 28. mája 2026 sa v Košiciach uskutoční podujatie SARIO
+  Business Day\, zamerané na firmy\, ktoré chcú nadviazať nové obchodn
+ é partnerstvá a rozvíjať spoluprácu.\n\nhttps://www.kosiceitvalley.sk
+ /events/sario-business-day-2026-v-kosiciach
+URL:https://www.kosiceitvalley.sk/events/sario-business-day-2026-v-kosiciac
+ h
+DTSTART;VALUE=DATE:20260528
+END:VEVENT
+BEGIN:VEVENT
 UID:ed91deaf8f1c13581c0702fabcb6fc574c40e235@cike-events
 DTSTAMP:20251108T023138Z
 CATEGORIES:ITVALLEY
@@ -612,18 +642,17 @@ URL:https://www.kosiceitvalley.sk/events/mice-day-kosice
 DTSTART;VALUE=DATE:20260528
 END:VEVENT
 BEGIN:VEVENT
-UID:fee27543a5bb92b00f028e05af338a5ea8363de0@cike-events
-DTSTAMP:20250721T204759Z
+UID:2e43054a13cfdea4b612eb4f733dcc3caf5340df@cike-events
+DTSTAMP:20251108T045302Z
 CATEGORIES:ITVALLEY
-SUMMARY:🔵 [ITVALLEY] SARIO Business Day 2026 v Košiciach
-LOCATION:Kongres hotel Roca\, Košice
-DESCRIPTION:Dňa 28. mája 2026 sa v Košiciach uskutoční podujatie SARIO
-  Business Day\, zamerané na firmy\, ktoré chcú nadviazať nové obchodn
- é partnerstvá a rozvíjať spoluprácu.\n\nhttps://www.kosiceitvalley.sk
- /events/sario-business-day-2026-v-kosiciach
-URL:https://www.kosiceitvalley.sk/events/sario-business-day-2026-v-kosiciac
- h
-DTSTART;VALUE=DATE:20260528
+SUMMARY:🔵 [ITVALLEY] CEO Breakfast
+LOCATION:DKC Veritas\, Dominikánske námestie 8\, Košice
+DESCRIPTION:Na CEO Breakfast privítame Hugo Gloss z DEKK Institute. Diskus
+ ia sa zameria na ekonomickú neistotu\, podnikanie na Slovensku a spoloče
+ nskú dôveru. Stretnutie lídrov sa uskutoční 27. mája o 9:00 v DKC Ve
+ ritas.\n\nhttps://www.kosiceitvalley.sk/events/ceo-breakfast
+URL:https://www.kosiceitvalley.sk/events/ceo-breakfast
+DTSTART;VALUE=DATE:20260527
 END:VEVENT
 BEGIN:VEVENT
 UID:9479fbd89ee6ba1417ec4766dcf6f056c55f2627@cike-events
@@ -639,19 +668,6 @@ DESCRIPTION:Online meetup člena klastra bart.sk o praktickom využití AI
  zitie-ai-v-digitalnych-rieseniach
 URL:https://www.kosiceitvalley.sk/events/strategicke-vyuzitie-ai-v-digitaln
  ych-rieseniach
-DTSTART;VALUE=DATE:20260527
-END:VEVENT
-BEGIN:VEVENT
-UID:2e43054a13cfdea4b612eb4f733dcc3caf5340df@cike-events
-DTSTAMP:20251108T045302Z
-CATEGORIES:ITVALLEY
-SUMMARY:🔵 [ITVALLEY] CEO Breakfast
-LOCATION:DKC Veritas\, Dominikánske námestie 8\, Košice
-DESCRIPTION:Na CEO Breakfast privítame Hugo Gloss z DEKK Institute. Diskus
- ia sa zameria na ekonomickú neistotu\, podnikanie na Slovensku a spoloče
- nskú dôveru. Stretnutie lídrov sa uskutoční 27. mája o 9:00 v DKC Ve
- ritas.\n\nhttps://www.kosiceitvalley.sk/events/ceo-breakfast
-URL:https://www.kosiceitvalley.sk/events/ceo-breakfast
 DTSTART;VALUE=DATE:20260527
 END:VEVENT
 BEGIN:VEVENT
@@ -1846,6 +1862,21 @@ URL:https://amcham.sk/events/3750/manpowergroup-employment-outlook-survey
 DTSTART;VALUE=DATE:20261210
 END:VEVENT
 BEGIN:VEVENT
+UID:362452fa6354aafb14d42776c5ad27e3b88df95d@cike-events
+DTSTAMP:20251130T195722Z
+CATEGORIES:AMCHAM
+SUMMARY:🟢 [AMCHAM] Invalid and Ineffective Legal Acts - local and intern
+ ational context
+LOCATION:Comenius University in Bratislava\, Faculty of Law\, Šafárikovo 
+ nám. č. 6\, Bratislava
+DESCRIPTION:Expert symposium organized by the Slovak Chamber of Tax Advisor
+ s\n\nhttps://amcham.sk/events/3756/invalid-and-ineffective-legal-acts-loca
+ l-and-international-context
+URL:https://amcham.sk/events/3756/invalid-and-ineffective-legal-acts-local-
+ and-international-context
+DTSTART;VALUE=DATE:20260202
+END:VEVENT
+BEGIN:VEVENT
 UID:9025df22c8e71fb70e8b82dc7a11e3cde0002e6c@cike-events
 DTSTAMP:20250716T124612Z
 CATEGORIES:AMCHAM
@@ -1878,6 +1909,17 @@ DESCRIPTION:Conference\n\nhttps://amcham.sk/events/3746/energy-digital-conf
  erence-2027
 URL:https://amcham.sk/events/3746/energy-digital-conference-2027
 DTSTART;VALUE=DATE:20260316
+END:VEVENT
+BEGIN:VEVENT
+UID:38ca4baf892d0344ba4454d9a22c9474eef1d339@cike-events
+DTSTAMP:20250619T022202Z
+CATEGORIES:AMCHAM
+SUMMARY:🟢 [AMCHAM] Summer Innovation Business Cocktail
+LOCATION:MINT Pradiareň\, Pradiareň 1900\, Bratislava
+DESCRIPTION:in Bratislava\n\nhttps://amcham.sk/events/3757/summer-innovatio
+ n-business-cocktail
+URL:https://amcham.sk/events/3757/summer-innovation-business-cocktail
+DTSTART;VALUE=DATE:20260625
 END:VEVENT
 BEGIN:VEVENT
 UID:c1e6a74923ea988cd602d39e808e80fc0f7f8084@cike-events
@@ -2798,20 +2840,6 @@ DTSTART:20261214T080000Z
 DTEND:20261214T100000Z
 END:VEVENT
 BEGIN:VEVENT
-UID:579f0eb9cb53538e856253df6ca83dfb6b5781ee@cike-events
-DTSTAMP:20250129T182029Z
-CATEGORIES:SOPK
-SUMMARY:🟧 [SOPK] Nový Colný kódex Únie (EÚ) 2026/2108
-DESCRIPTION:Banskobystrická regionálna komora SOPK Vás pozýva na semin
- ár „Nový Colný kódex Únie (EÚ) 2026/2108“\, ktorý sa bude kona
- ť  dňa 15.12 2026 od 8.30h do 15:00h. v zasadačke Banskobystrickej RK
-  SOPK\, Nám. Š. [...] \\n\n\nhttps://www.sopk.sk/event/novy-colny-kodex-
- unie-eu-2026-2108
-URL:https://www.sopk.sk/event/novy-colny-kodex-unie-eu-2026-2108
-DTSTART:20261215T073000Z
-DTEND:20261215T140000Z
-END:VEVENT
-BEGIN:VEVENT
 UID:b832bf36d80a9ac5fe0cc025ac45829b1e39c188@cike-events
 DTSTAMP:20251109T050623Z
 CATEGORIES:SOPK
@@ -2826,6 +2854,37 @@ URL:https://www.sopk.sk/event/webinar-taric-colny-sadzobnik-a-zatriedenie-t
  ovaru
 DTSTART:20261215T080000Z
 DTEND:20261215T140000Z
+END:VEVENT
+BEGIN:VEVENT
+UID:7ccd1e2b58efccfd19781355b4e2ff1698beb1b7@cike-events
+DTSTAMP:20250407T092959Z
+CATEGORIES:SOPK
+SUMMARY:🟧 [SOPK] Webináre: ROČNÉ ZÚČTOVANIE ZA ROK 2026\, LEGISLAT
+ ÍVNE ZMENY NA ROK 2027
+DESCRIPTION:Žilinská regionálna komora SOPK Vás pozýva na odborný web
+ inár ROČNÉ ZÚČTOVANIE ZA ROK 2026\, LEGISLATÍVNE ZMENY NA ROK 2027 T
+ ermíny: 15.\, 16. alebo 17. decembra 2026\, 12.\, 13.\, 15.\, 20. alebo
+  22. januára [...] \\n\n\nhttps://www.sopk.sk/event/webinare-rocne-zuctov
+ anie-za-rok-2026-legislativne-zmeny-na-rok-2027
+URL:https://www.sopk.sk/event/webinare-rocne-zuctovanie-za-rok-2026-legisla
+ tivne-zmeny-na-rok-2027
+DTSTART:20261215T080000Z
+DTEND:20261215T143000Z
+END:VEVENT
+BEGIN:VEVENT
+UID:579f0eb9cb53538e856253df6ca83dfb6b5781ee@cike-events
+DTSTAMP:20250129T182029Z
+CATEGORIES:SOPK
+SUMMARY:🟧 [SOPK] Nový Colný kódex Únie (EÚ) 2026/2108 ZMENA TERMÍN
+ U!!!
+DESCRIPTION:Banskobystrická regionálna komora SOPK Vás pozýva na semin
+ ár „Nový Colný kódex Únie (EÚ) 2026/2108“\, ktorý sa bude kona
+ ť  dňa 16.12 2026 od 8.30h do 15:00h. v zasadačke Banskobystrickej RK
+  SOPK\, Nám. Š. [...] \\n\n\nhttps://www.sopk.sk/event/novy-colny-kodex-
+ unie-eu-2026-2108
+URL:https://www.sopk.sk/event/novy-colny-kodex-unie-eu-2026-2108
+DTSTART:20261216T073000Z
+DTEND:20261216T140000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:a11330e02c1baa1450a5e8a78ccf8058b7dcd37d@cike-events
