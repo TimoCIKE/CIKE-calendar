@@ -6,20 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:CIKE Events
 X-WR-TIMEZONE:Europe/Bratislava
 BEGIN:VEVENT
-UID:b42c82dbd135da39d594296b88b4150efe48aa52@cike-events
-DTSTAMP:20250905T023207Z
-CATEGORIES:ITVALLEY
-SUMMARY:🔵 [ITVALLEY] CRACK THE SEASON: Košice IT Valley Christmas Gathe
- ring
-LOCATION:GESTO cafe&brunch\, Námestie L. Novomeského 13\, Košice
-DESCRIPTION:Vykročme spoločne do vianočného obdobia! Večer je určený
-  pre členov a partnerov Košice IT Valley.\n\nhttps://www.kosiceitvalley.
- sk/events/crack-the-season-kosice-it-valley-christmas-gathering
-URL:https://www.kosiceitvalley.sk/events/crack-the-season-kosice-it-valley-
- christmas-gathering
-DTSTART;VALUE=DATE:20261209
-END:VEVENT
-BEGIN:VEVENT
 UID:d2b988a53cc54d5dec1bea6ee14ac52df0bd9119@cike-events
 DTSTAMP:20250120T154735Z
 CATEGORIES:ITVALLEY
@@ -67,6 +53,20 @@ URL:https://www.kosiceitvalley.sk/events/zborovna-5
 DTSTART;VALUE=DATE:20270218
 END:VEVENT
 BEGIN:VEVENT
+UID:b42c82dbd135da39d594296b88b4150efe48aa52@cike-events
+DTSTAMP:20250905T023207Z
+CATEGORIES:ITVALLEY
+SUMMARY:🔵 [ITVALLEY] CRACK THE SEASON: Košice IT Valley Christmas Gathe
+ ring
+LOCATION:GESTO cafe&brunch\, Námestie L. Novomeského 13\, Košice
+DESCRIPTION:Vykročme spoločne do vianočného obdobia! Večer je určený
+  pre členov a partnerov Košice IT Valley.\n\nhttps://www.kosiceitvalley.
+ sk/events/crack-the-season-kosice-it-valley-christmas-gathering
+URL:https://www.kosiceitvalley.sk/events/crack-the-season-kosice-it-valley-
+ christmas-gathering
+DTSTART;VALUE=DATE:20261209
+END:VEVENT
+BEGIN:VEVENT
 UID:0a9a64acb25e558a3a603a99c3a8a36084d6f107@cike-events
 DTSTAMP:20251109T195346Z
 CATEGORIES:ITVALLEY
@@ -111,19 +111,6 @@ URL:https://www.kosiceitvalley.sk/events/industry-4-0-showroom-mitsubishi-e
 DTSTART;VALUE=DATE:20261124
 END:VEVENT
 BEGIN:VEVENT
-UID:66a17d068af7d49b9b28ad359a1ed435d36d17df@cike-events
-DTSTAMP:20250630T005310Z
-CATEGORIES:ITVALLEY
-SUMMARY:🔵 [ITVALLEY] Od obchodu až po výrobu
-LOCATION:Bezplatný webinár
-DESCRIPTION:Naša členská spoločnosť Telegrafia\, a.s. pozýva na bezpl
- atný online webinár Od obchodu po výrobu\, ktorý ukáže\, ako efektí
- vne prepojiť obchod\, sklad a výrobu v jednom systéme.\n\nhttps://www.k
- osiceitvalley.sk/events/od-obchodu-az-po-vyrobu
-URL:https://www.kosiceitvalley.sk/events/od-obchodu-az-po-vyrobu
-DTSTART;VALUE=DATE:20261119
-END:VEVENT
-BEGIN:VEVENT
 UID:306f1c377a7a82bd977c368ff1c4770ed56afc92@cike-events
 DTSTAMP:20250805T223722Z
 CATEGORIES:ITVALLEY
@@ -137,6 +124,19 @@ DESCRIPTION:Ako zabezpečiť kontinuitu firmy\, ochrániť jej majetok a za
  sa-firma-pripravena-fungovat-aj-bez-vas
 URL:https://www.kosiceitvalley.sk/events/je-vasa-firma-pripravena-fungovat-
  aj-bez-vas
+DTSTART;VALUE=DATE:20261119
+END:VEVENT
+BEGIN:VEVENT
+UID:66a17d068af7d49b9b28ad359a1ed435d36d17df@cike-events
+DTSTAMP:20250630T005310Z
+CATEGORIES:ITVALLEY
+SUMMARY:🔵 [ITVALLEY] Od obchodu až po výrobu
+LOCATION:Bezplatný webinár
+DESCRIPTION:Naša členská spoločnosť Telegrafia\, a.s. pozýva na bezpl
+ atný online webinár Od obchodu po výrobu\, ktorý ukáže\, ako efektí
+ vne prepojiť obchod\, sklad a výrobu v jednom systéme.\n\nhttps://www.k
+ osiceitvalley.sk/events/od-obchodu-az-po-vyrobu
+URL:https://www.kosiceitvalley.sk/events/od-obchodu-az-po-vyrobu
 DTSTART;VALUE=DATE:20261119
 END:VEVENT
 BEGIN:VEVENT
@@ -169,21 +169,6 @@ URL:https://www.kosiceitvalley.sk/events/business-breakfast-ai-for-leaders-
 DTSTART;VALUE=DATE:20261112
 END:VEVENT
 BEGIN:VEVENT
-UID:6c549c86719415a0c5f31262fc239310c16c3585@cike-events
-DTSTAMP:20250721T184549Z
-CATEGORIES:ITVALLEY
-SUMMARY:🔵 [ITVALLEY] Hackathon | Code. Solve. Impact.
-LOCATION:UVP Technicom\, Němcovej 5
-DESCRIPTION:Programovanie. Mentoring. Zábava. Účastníkov čaká intenz
- ívne 24-hodinové podujatie\, počas ktorého budú riešiť technické v
- ýzvy\, konzultovať svoje nápady s mentormi a pracovať na funkčných a
-  inovatívnych riešeniach.\n\nhttps://www.kosiceitvalley.sk/events/hackat
- on
-URL:https://www.kosiceitvalley.sk/events/hackaton
-DTSTART;VALUE=DATE:20261110
-DTEND;VALUE=DATE:20261112
-END:VEVENT
-BEGIN:VEVENT
 UID:46f8f7eda441d06314f8fddc44840d8a911e335b@cike-events
 DTSTAMP:20250320T065634Z
 CATEGORIES:ITVALLEY
@@ -197,6 +182,21 @@ DESCRIPTION:AI už dnes mení spôsob\, akým plánujeme projekty\, riadime
 URL:https://www.kosiceitvalley.sk/events/buducnost-netechnickych-roli-v-ere
  -ai
 DTSTART;VALUE=DATE:20261110
+END:VEVENT
+BEGIN:VEVENT
+UID:6c549c86719415a0c5f31262fc239310c16c3585@cike-events
+DTSTAMP:20250721T184549Z
+CATEGORIES:ITVALLEY
+SUMMARY:🔵 [ITVALLEY] Hackathon | Code. Solve. Impact.
+LOCATION:UVP Technicom\, Němcovej 5
+DESCRIPTION:Programovanie. Mentoring. Zábava. Účastníkov čaká intenz
+ ívne 24-hodinové podujatie\, počas ktorého budú riešiť technické v
+ ýzvy\, konzultovať svoje nápady s mentormi a pracovať na funkčných a
+  inovatívnych riešeniach.\n\nhttps://www.kosiceitvalley.sk/events/hackat
+ on
+URL:https://www.kosiceitvalley.sk/events/hackaton
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261112
 END:VEVENT
 BEGIN:VEVENT
 UID:0a473b2dedfced3bf91864ecb99a12c5e1ce4145@cike-events
@@ -1851,17 +1851,6 @@ URL:https://www.kosiceitvalley.sk/events/workshop-pre-zeny-digitalny-market
 DTSTART;VALUE=DATE:20240516
 END:VEVENT
 BEGIN:VEVENT
-UID:d5c32a66c753b57a083b56910e6fd9928d7533b0@cike-events
-DTSTAMP:20250821T142556Z
-CATEGORIES:AMCHAM
-SUMMARY:🟢 [AMCHAM] ManpowerGroup Employment Outlook Survey
-LOCATION:Landererova 12\, Bratislava / Online via ZOOM
-DESCRIPTION:organized by Manpower\n\nhttps://amcham.sk/events/3750/manpower
- group-employment-outlook-survey
-URL:https://amcham.sk/events/3750/manpowergroup-employment-outlook-survey
-DTSTART;VALUE=DATE:20261210
-END:VEVENT
-BEGIN:VEVENT
 UID:362452fa6354aafb14d42776c5ad27e3b88df95d@cike-events
 DTSTAMP:20251130T195722Z
 CATEGORIES:AMCHAM
@@ -2793,21 +2782,6 @@ DTSTART:20261209T230000Z
 DTEND:20261211T225959Z
 END:VEVENT
 BEGIN:VEVENT
-UID:46edf032e16b12498445b9e313aaec736734d61b@cike-events
-DTSTAMP:20250811T074017Z
-CATEGORIES:SOPK
-SUMMARY:🟧 [SOPK] Ako vytvárať dobré vzťahy
-LOCATION:Prešovská regionálna komora\, Vajanského 10\, Prešov\, 080 01
-DESCRIPTION:Zdravé pracovné a osobné vzťahy fungujú na princípe vyvá
- ženej výmeny a rešpektu\, zatiaľ čo s toxickými ľuďmi hlbšie prep
- ojenie nevybudujete. Skutočný work-life balance nie je o matematickom de
- lení času\, ale o [...] \\n\n\nhttps://www.sopk.sk/event/ako-vytvarat-do
- bre-vztahy
-URL:https://www.sopk.sk/event/ako-vytvarat-dobre-vztahy
-DTSTART:20261210T080000Z
-DTEND:20261210T120000Z
-END:VEVENT
-BEGIN:VEVENT
 UID:9c4cbcc1f37692fa1c4571bd6a9282697f2189e1@cike-events
 DTSTAMP:20250622T005910Z
 CATEGORIES:SOPK
@@ -3106,8 +3080,6 @@ DTSTAMP:20250403T141509Z
 CATEGORIES:SOPK
 SUMMARY:🟧 [SOPK] SAVE THE DATE: Valné zhromaždenie Trenčianskej regio
  nálnej komory SOPK
-LOCATION:Trenčiansky samosprávny kraj\, K dolnej stanici 7282/20A\,\, Tr
- enčín
 DESCRIPTION:\\n\n\nhttps://www.sopk.sk/event/valne-zasadnutie-trencianskej-
  regionalnej-komory-sopk
 URL:https://www.sopk.sk/event/valne-zasadnutie-trencianskej-regionalnej-kom
@@ -3176,20 +3148,6 @@ URL:https://www.sopk.sk/event/obchodna-misia-do-indonezie-zistujeme-predbez
  ny-zaujem-firiem
 DTSTART:20270510T060000Z
 DTEND:20270516T150000Z
-END:VEVENT
-BEGIN:VEVENT
-UID:270b0174768114c4aa56402d73fdc2264757b78d@cike-events
-DTSTAMP:20250405T001344Z
-CATEGORIES:SOPK
-SUMMARY:🟧 [SOPK] Seminár: Nakupujem a vyjednávam
-DESCRIPTION:Pozývame Vás na odborný prezenčný tréning Nakupujem a vyj
- ednávam\, ktorý Vám poskytne praktický návod\, ako efektívne vyjedn
- ávať\, dosiahnuť výhodné obchodné podmienky a budovať stabilné dod
- ávateľské vzťahy bez konfliktov. Dátum a čas: [...] \\n\n\nhttps://w
- ww.sopk.sk/event/seminar-nakupujem-a-vyjednavam
-URL:https://www.sopk.sk/event/seminar-nakupujem-a-vyjednavam
-DTSTART:20261105T080000Z
-DTEND:20261105T150000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:26a228900be1f42878d77133a4b49f6f4f415e05@cike-events
@@ -3353,18 +3311,19 @@ DTSTART:20261208T085000Z
 DTEND:20261208T110000Z
 END:VEVENT
 BEGIN:VEVENT
-UID:1f46999267e387d67cdcaa0060abaaff1af55311@cike-events
-DTSTAMP:20250313T043247Z
+UID:46edf032e16b12498445b9e313aaec736734d61b@cike-events
+DTSTAMP:20250811T074017Z
 CATEGORIES:SOPK
-SUMMARY:🟧 [SOPK] Webinár: Riadenie času
-DESCRIPTION:Pozývame Vás na praktický webinár Riadenie času\, ktorý V
- ám poskytne efektívne nástroje na zníženie stresu\, elimináciu časo
- vých strát a vybudovanie dlhodobých produktívnych návykov. Dátum a 
- čas: 8. 10. 2026 v čase [...] \\n\n\nhttps://www.sopk.sk/event/webinar-r
- iadenie-casu
-URL:https://www.sopk.sk/event/webinar-riadenie-casu
-DTSTART:20261008T070000Z
-DTEND:20261008T120000Z
+SUMMARY:🟧 [SOPK] Ako vytvárať dobré vzťahy
+LOCATION:Prešovská regionálna komora\, Vajanského 10\, Prešov\, 080 01
+DESCRIPTION:Zdravé pracovné a osobné vzťahy fungujú na princípe vyvá
+ ženej výmeny a rešpektu\, zatiaľ čo s toxickými ľuďmi hlbšie prep
+ ojenie nevybudujete. Skutočný work-life balance nie je o matematickom de
+ lení času\, ale o [...] \\n\n\nhttps://www.sopk.sk/event/ako-vytvarat-do
+ bre-vztahy
+URL:https://www.sopk.sk/event/ako-vytvarat-dobre-vztahy
+DTSTART:20261210T080000Z
+DTEND:20261210T120000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:89edfa8e2728848e0ddfb599954949932d20c16e@cike-events
@@ -3541,20 +3500,18 @@ DTSTART:20261105T080000Z
 DTEND:20261105T110000Z
 END:VEVENT
 BEGIN:VEVENT
-UID:1660dc67edb0d9aa7075dfed09216f8639d7c015@cike-events
-DTSTAMP:20251022T072736Z
+UID:270b0174768114c4aa56402d73fdc2264757b78d@cike-events
+DTSTAMP:20250405T001344Z
 CATEGORIES:SOPK
-SUMMARY:🟧 [SOPK] webinár – Zákon o rovnakom odmeňovaní mužov a ž
- ien
-DESCRIPTION:Nitrianska regionálna komora SOPK Vás 17.9.2026 od 09:00 - 13
- :30 hod pozýva na webinár Zákon o rovnakom odmeňovaní mužov a žien 
- kód: 20260917 Lektor: RNDr. Jozef Mihál Čas: 9:00 – 13:30  (v [...]
-  \\n\n\nhttps://www.sopk.sk/event/webinar-zakon-o-rovnakom-odmenovani-muzo
- v-a-zien-3
-URL:https://www.sopk.sk/event/webinar-zakon-o-rovnakom-odmenovani-muzov-a-z
- ien-3
-DTSTART:20260917T070000Z
-DTEND:20260917T113000Z
+SUMMARY:🟧 [SOPK] Seminár: Nakupujem a vyjednávam
+DESCRIPTION:Pozývame Vás na odborný prezenčný tréning Nakupujem a vyj
+ ednávam\, ktorý Vám poskytne praktický návod\, ako efektívne vyjedn
+ ávať\, dosiahnuť výhodné obchodné podmienky a budovať stabilné dod
+ ávateľské vzťahy bez konfliktov. Dátum a čas: [...] \\n\n\nhttps://w
+ ww.sopk.sk/event/seminar-nakupujem-a-vyjednavam
+URL:https://www.sopk.sk/event/seminar-nakupujem-a-vyjednavam
+DTSTART:20261105T080000Z
+DTEND:20261105T150000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:3d9c31b4ebba6b34ba77d19b092d04a525b95a60@cike-events
@@ -3727,20 +3684,18 @@ DTSTART:20261007T220000Z
 DTEND:20261008T215959Z
 END:VEVENT
 BEGIN:VEVENT
-UID:9f906ba33f0f982c21928199d542eb8d7c472e98@cike-events
-DTSTAMP:20250823T134155Z
+UID:1f46999267e387d67cdcaa0060abaaff1af55311@cike-events
+DTSTAMP:20250313T043247Z
 CATEGORIES:SOPK
-SUMMARY:🟧 [SOPK] Nájdite svojho nového dodávateľa na China Brand Fai
- r 2026!
-DESCRIPTION:Nenechajte si ujsť China Brand Fair 2026\, jedno z najvýznamn
- ejších biznis podujatí roka\, ktoré sa uskutoční v dňoch 18. – 20
- . júna na výstavisku Hungexpo v Budapešti. Výstava ponúka jedinečnú
-  príležitosť [...] \\n\n\nhttps://www.sopk.sk/event/najdite-svojho-nove
- ho-dodavatela-na-china-brand-fair-2026
-URL:https://www.sopk.sk/event/najdite-svojho-noveho-dodavatela-na-china-bra
- nd-fair-2026
-DTSTART:20260617T220000Z
-DTEND:20260620T215959Z
+SUMMARY:🟧 [SOPK] Webinár: Riadenie času
+DESCRIPTION:Pozývame Vás na praktický webinár Riadenie času\, ktorý V
+ ám poskytne efektívne nástroje na zníženie stresu\, elimináciu časo
+ vých strát a vybudovanie dlhodobých produktívnych návykov. Dátum a 
+ čas: 8. 10. 2026 v čase [...] \\n\n\nhttps://www.sopk.sk/event/webinar-r
+ iadenie-casu
+URL:https://www.sopk.sk/event/webinar-riadenie-casu
+DTSTART:20261008T070000Z
+DTEND:20261008T120000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:fb273cb422a26e52797c681087d5abbf79ba4752@cike-events
@@ -3914,18 +3869,20 @@ DTSTART:20260909T063000Z
 DTEND:20260909T103000Z
 END:VEVENT
 BEGIN:VEVENT
-UID:7527597c95056b4bd57f373b6923b476e1dfeac8@cike-events
-DTSTAMP:20251212T061413Z
+UID:1660dc67edb0d9aa7075dfed09216f8639d7c015@cike-events
+DTSTAMP:20251022T072736Z
 CATEGORIES:SOPK
-SUMMARY:🟧 [SOPK] SARIO Business Day — V regiónoch 2026 Košice
-DESCRIPTION:Objavte počas podujatia SARIO Bussines Day — V regiónoch pr
- íležitosti pre rozvoj vašej firmy na východnom Slovensku. Pripojte sa 
- 28. mája 2026 k lídrom štátu\, regiónu\, akademického sektora a prie
- myslu a [...] \\n\n\nhttps://www.sopk.sk/event/sario-business-day-v-region
- och-2026-kosice
-URL:https://www.sopk.sk/event/sario-business-day-v-regionoch-2026-kosice
-DTSTART:20260528T060000Z
-DTEND:20260528T150000Z
+SUMMARY:🟧 [SOPK] webinár – Zákon o rovnakom odmeňovaní mužov a ž
+ ien
+DESCRIPTION:Nitrianska regionálna komora SOPK Vás 17.9.2026 od 09:00 - 13
+ :30 hod pozýva na webinár Zákon o rovnakom odmeňovaní mužov a žien 
+ kód: 20260917 Lektor: RNDr. Jozef Mihál Čas: 9:00 – 13:30  (v [...]
+  \\n\n\nhttps://www.sopk.sk/event/webinar-zakon-o-rovnakom-odmenovani-muzo
+ v-a-zien-3
+URL:https://www.sopk.sk/event/webinar-zakon-o-rovnakom-odmenovani-muzov-a-z
+ ien-3
+DTSTART:20260917T070000Z
+DTEND:20260917T113000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:7e69980ea933d5c1a3133d9a2ee1f7540e4d2e67@cike-events
@@ -4101,20 +4058,20 @@ DTSTART:20260617T080000Z
 DTEND:20260617T110000Z
 END:VEVENT
 BEGIN:VEVENT
-UID:143ae48d169038921db7ff5d4b9f964950dbbc66@cike-events
-DTSTAMP:20250317T142736Z
+UID:9f906ba33f0f982c21928199d542eb8d7c472e98@cike-events
+DTSTAMP:20250823T134155Z
 CATEGORIES:SOPK
-SUMMARY:🟧 [SOPK] „INCOTERMS 2020: Nové pravidlá – staré problémy
- ?“
-LOCATION:BBRK SOPK\, Nám. Š. Moysesa 4\, Banská Bystrica\, 974 01
-DESCRIPTION:Banskobystrická regionálna komora SOPK Vás pozýva na semin
- ár „INCOTERMS 2020: Nové pravidlá – staré problémy?“\, ktorý s
- a bude konať  dňa 19. mája 2026 od 9:00 do 13:00 hod. v zasadačke Ban
- skobystrickej [...] \\n\n\nhttps://www.sopk.sk/event/incoterms-2020-nove-p
- ravidla-stare-problemy-4
-URL:https://www.sopk.sk/event/incoterms-2020-nove-pravidla-stare-problemy-4
-DTSTART:20260519T070000Z
-DTEND:20260519T110000Z
+SUMMARY:🟧 [SOPK] Nájdite svojho nového dodávateľa na China Brand Fai
+ r 2026!
+DESCRIPTION:Nenechajte si ujsť China Brand Fair 2026\, jedno z najvýznamn
+ ejších biznis podujatí roka\, ktoré sa uskutoční v dňoch 18. – 20
+ . júna na výstavisku Hungexpo v Budapešti. Výstava ponúka jedinečnú
+  príležitosť [...] \\n\n\nhttps://www.sopk.sk/event/najdite-svojho-nove
+ ho-dodavatela-na-china-brand-fair-2026
+URL:https://www.sopk.sk/event/najdite-svojho-noveho-dodavatela-na-china-bra
+ nd-fair-2026
+DTSTART:20260617T220000Z
+DTEND:20260620T215959Z
 END:VEVENT
 BEGIN:VEVENT
 UID:4bb8b0fd83715ea37970067a7260378140ebcd75@cike-events
@@ -4280,18 +4237,18 @@ DTSTART:20260527T070000Z
 DTEND:20260527T113000Z
 END:VEVENT
 BEGIN:VEVENT
-UID:febfa3437a047d577b8a3a553ffe055c9372e692@cike-events
-DTSTAMP:20250607T193451Z
+UID:7527597c95056b4bd57f373b6923b476e1dfeac8@cike-events
+DTSTAMP:20251212T061413Z
 CATEGORIES:SOPK
-SUMMARY:🟧 [SOPK] Odborný seminár: Colné predpisy v praxi
-DESCRIPTION:Dátum a čas: 30.marec 2026 v čase 9:00 - 16:00 hod. Miesto k
- onania: Bratislavská regionálna komora\, Jašíkova 6\, Ružinov\, Brati
- slava REGISTRÁCIA TU Obsah školenia: • Úvod do colnej problematiky 
- • Prehľad [...] \\n\n\nhttps://www.sopk.sk/event/odborny-seminar-colne-
- predpisy-v-praxi
-URL:https://www.sopk.sk/event/odborny-seminar-colne-predpisy-v-praxi
-DTSTART:20260330T070000Z
-DTEND:20260330T140000Z
+SUMMARY:🟧 [SOPK] SARIO Business Day — V regiónoch 2026 Košice
+DESCRIPTION:Objavte počas podujatia SARIO Bussines Day — V regiónoch pr
+ íležitosti pre rozvoj vašej firmy na východnom Slovensku. Pripojte sa 
+ 28. mája 2026 k lídrom štátu\, regiónu\, akademického sektora a prie
+ myslu a [...] \\n\n\nhttps://www.sopk.sk/event/sario-business-day-v-region
+ och-2026-kosice
+URL:https://www.sopk.sk/event/sario-business-day-v-regionoch-2026-kosice
+DTSTART:20260528T060000Z
+DTEND:20260528T150000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:fa71fc6904bf8f2340002c14f5b11799f2461065@cike-events
@@ -4468,5 +4425,21 @@ URL:https://www.sopk.sk/event/odborna-diskusia-skryte-poklady-nasich-firiem
  -od-inspiracie-k-praxi
 DTSTART:20260519T070000Z
 DTEND:20260519T090000Z
+END:VEVENT
+BEGIN:VEVENT
+UID:143ae48d169038921db7ff5d4b9f964950dbbc66@cike-events
+DTSTAMP:20250317T142736Z
+CATEGORIES:SOPK
+SUMMARY:🟧 [SOPK] „INCOTERMS 2020: Nové pravidlá – staré problémy
+ ?“
+LOCATION:BBRK SOPK\, Nám. Š. Moysesa 4\, Banská Bystrica\, 974 01
+DESCRIPTION:Banskobystrická regionálna komora SOPK Vás pozýva na semin
+ ár „INCOTERMS 2020: Nové pravidlá – staré problémy?“\, ktorý s
+ a bude konať  dňa 19. mája 2026 od 9:00 do 13:00 hod. v zasadačke Ban
+ skobystrickej [...] \\n\n\nhttps://www.sopk.sk/event/incoterms-2020-nove-p
+ ravidla-stare-problemy-4
+URL:https://www.sopk.sk/event/incoterms-2020-nove-pravidla-stare-problemy-4
+DTSTART:20260519T070000Z
+DTEND:20260519T110000Z
 END:VEVENT
 END:VCALENDAR
