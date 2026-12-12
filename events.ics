@@ -169,21 +169,6 @@ URL:https://www.kosiceitvalley.sk/events/business-breakfast-ai-for-leaders-
 DTSTART;VALUE=DATE:20261112
 END:VEVENT
 BEGIN:VEVENT
-UID:6c549c86719415a0c5f31262fc239310c16c3585@cike-events
-DTSTAMP:20250721T184549Z
-CATEGORIES:ITVALLEY
-SUMMARY:🔵 [ITVALLEY] Hackathon | Code. Solve. Impact.
-LOCATION:UVP Technicom\, Němcovej 5
-DESCRIPTION:Programovanie. Mentoring. Zábava. Účastníkov čaká intenz
- ívne 24-hodinové podujatie\, počas ktorého budú riešiť technické v
- ýzvy\, konzultovať svoje nápady s mentormi a pracovať na funkčných a
-  inovatívnych riešeniach.\n\nhttps://www.kosiceitvalley.sk/events/hackat
- on
-URL:https://www.kosiceitvalley.sk/events/hackaton
-DTSTART;VALUE=DATE:20261110
-DTEND;VALUE=DATE:20261112
-END:VEVENT
-BEGIN:VEVENT
 UID:46f8f7eda441d06314f8fddc44840d8a911e335b@cike-events
 DTSTAMP:20250320T065634Z
 CATEGORIES:ITVALLEY
@@ -197,6 +182,21 @@ DESCRIPTION:AI už dnes mení spôsob\, akým plánujeme projekty\, riadime
 URL:https://www.kosiceitvalley.sk/events/buducnost-netechnickych-roli-v-ere
  -ai
 DTSTART;VALUE=DATE:20261110
+END:VEVENT
+BEGIN:VEVENT
+UID:6c549c86719415a0c5f31262fc239310c16c3585@cike-events
+DTSTAMP:20250721T184549Z
+CATEGORIES:ITVALLEY
+SUMMARY:🔵 [ITVALLEY] Hackathon | Code. Solve. Impact.
+LOCATION:UVP Technicom\, Němcovej 5
+DESCRIPTION:Programovanie. Mentoring. Zábava. Účastníkov čaká intenz
+ ívne 24-hodinové podujatie\, počas ktorého budú riešiť technické v
+ ýzvy\, konzultovať svoje nápady s mentormi a pracovať na funkčných a
+  inovatívnych riešeniach.\n\nhttps://www.kosiceitvalley.sk/events/hackat
+ on
+URL:https://www.kosiceitvalley.sk/events/hackaton
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261112
 END:VEVENT
 BEGIN:VEVENT
 UID:0a473b2dedfced3bf91864ecb99a12c5e1ce4145@cike-events
@@ -420,21 +420,6 @@ URL:https://www.kosiceitvalley.sk/events/lokalne-korene-globalne-moznosti
 DTSTART;VALUE=DATE:20260625
 END:VEVENT
 BEGIN:VEVENT
-UID:227c4211ebd28099caa8d7e30de9b693a8395072@cike-events
-DTSTAMP:20250227T100732Z
-CATEGORIES:ITVALLEY
-SUMMARY:🔵 [ITVALLEY] ESG Awards 2026
-LOCATION:Hotel & Restaurant Resort Barca
-DESCRIPTION:V Košice IT Valley otvárame druhý ročník ocenenia ESG Awar
- ds\, iniciatívy\, ktorá oceňuje firmy a jednotlivcov významne prispiev
- ajúcich k udržateľnému rozvoju východného Slovenska a prinášajúci
- ch výnimočné výsledky v oblasti environmentálnych\, sociálnych a ria
- diacich aspektov podnikania.\n\nhttps://www.kosiceitvalley.sk/events/esg-a
- wards-2026
-URL:https://www.kosiceitvalley.sk/events/esg-awards-2026
-DTSTART;VALUE=DATE:20260623
-END:VEVENT
-BEGIN:VEVENT
 UID:f2ed1b5d4dd669198f88f035c96d9b72fea864df@cike-events
 DTSTAMP:20251012T075924Z
 CATEGORIES:ITVALLEY
@@ -448,6 +433,21 @@ DESCRIPTION:Za posledné roky sme úspešne etablovali koncepty Summer Nigh
  ://www.kosiceitvalley.sk/events/summer-night-out-s-kosice-it-valley
 URL:https://www.kosiceitvalley.sk/events/summer-night-out-s-kosice-it-valle
  y
+DTSTART;VALUE=DATE:20260623
+END:VEVENT
+BEGIN:VEVENT
+UID:227c4211ebd28099caa8d7e30de9b693a8395072@cike-events
+DTSTAMP:20250227T100732Z
+CATEGORIES:ITVALLEY
+SUMMARY:🔵 [ITVALLEY] ESG Awards 2026
+LOCATION:Hotel & Restaurant Resort Barca
+DESCRIPTION:V Košice IT Valley otvárame druhý ročník ocenenia ESG Awar
+ ds\, iniciatívy\, ktorá oceňuje firmy a jednotlivcov významne prispiev
+ ajúcich k udržateľnému rozvoju východného Slovenska a prinášajúci
+ ch výnimočné výsledky v oblasti environmentálnych\, sociálnych a ria
+ diacich aspektov podnikania.\n\nhttps://www.kosiceitvalley.sk/events/esg-a
+ wards-2026
+URL:https://www.kosiceitvalley.sk/events/esg-awards-2026
 DTSTART;VALUE=DATE:20260623
 END:VEVENT
 BEGIN:VEVENT
@@ -519,22 +519,6 @@ URL:https://www.kosiceitvalley.sk/events/kasv-slavnostne-odovzdavanie-diplo
 DTSTART;VALUE=DATE:20260612
 END:VEVENT
 BEGIN:VEVENT
-UID:40130c11382592cee13a94bffeaa810837fece79@cike-events
-DTSTAMP:20250922T105630Z
-CATEGORIES:ITVALLEY
-SUMMARY:🔵 [ITVALLEY] Focus Groups: Budúcnosť je automotive
-LOCATION:UVP Technicom
-DESCRIPTION:V spolupráci s Business Košice po konferencii dňa 9.6.2026 n
- adviažeme na diskusiu pracovným stretnutím\, ktorého cieľom je premen
- iť idey na konkrétne kroky. Formát troch facilitovaných workshopov pri
- nesie priestor na hlbšiu spoluprácu\, výmenu skúseností a návrh rie
- šení pre budúcnosť regiónu.\n\nhttps://www.kosiceitvalley.sk/events/f
- ocus-groups-buducnost-je-automotive
-URL:https://www.kosiceitvalley.sk/events/focus-groups-buducnost-je-automoti
- ve
-DTSTART;VALUE=DATE:20260609
-END:VEVENT
-BEGIN:VEVENT
 UID:9d34d1d055cf416785b510116a32ef8a6a0ff349@cike-events
 DTSTAMP:20250913T094249Z
 CATEGORIES:ITVALLEY
@@ -549,6 +533,22 @@ DESCRIPTION:Finále projektu Lab IT Creativity 5 prinesie deň plný techno
  neho ročníka.\n\nhttps://www.kosiceitvalley.sk/events/finale-lab-it-crea
  tivity-5
 URL:https://www.kosiceitvalley.sk/events/finale-lab-it-creativity-5
+DTSTART;VALUE=DATE:20260609
+END:VEVENT
+BEGIN:VEVENT
+UID:40130c11382592cee13a94bffeaa810837fece79@cike-events
+DTSTAMP:20250922T105630Z
+CATEGORIES:ITVALLEY
+SUMMARY:🔵 [ITVALLEY] Focus Groups: Budúcnosť je automotive
+LOCATION:UVP Technicom
+DESCRIPTION:V spolupráci s Business Košice po konferencii dňa 9.6.2026 n
+ adviažeme na diskusiu pracovným stretnutím\, ktorého cieľom je premen
+ iť idey na konkrétne kroky. Formát troch facilitovaných workshopov pri
+ nesie priestor na hlbšiu spoluprácu\, výmenu skúseností a návrh rie
+ šení pre budúcnosť regiónu.\n\nhttps://www.kosiceitvalley.sk/events/f
+ ocus-groups-buducnost-je-automotive
+URL:https://www.kosiceitvalley.sk/events/focus-groups-buducnost-je-automoti
+ ve
 DTSTART;VALUE=DATE:20260609
 END:VEVENT
 BEGIN:VEVENT
@@ -615,20 +615,6 @@ URL:https://www.kosiceitvalley.sk/events/eduscrum-pre-pedagogov
 DTSTART;VALUE=DATE:20260602
 END:VEVENT
 BEGIN:VEVENT
-UID:fee27543a5bb92b00f028e05af338a5ea8363de0@cike-events
-DTSTAMP:20250721T204759Z
-CATEGORIES:ITVALLEY
-SUMMARY:🔵 [ITVALLEY] SARIO Business Day 2026 v Košiciach
-LOCATION:Kongres hotel Roca\, Košice
-DESCRIPTION:Dňa 28. mája 2026 sa v Košiciach uskutoční podujatie SARIO
-  Business Day\, zamerané na firmy\, ktoré chcú nadviazať nové obchodn
- é partnerstvá a rozvíjať spoluprácu.\n\nhttps://www.kosiceitvalley.sk
- /events/sario-business-day-2026-v-kosiciach
-URL:https://www.kosiceitvalley.sk/events/sario-business-day-2026-v-kosiciac
- h
-DTSTART;VALUE=DATE:20260528
-END:VEVENT
-BEGIN:VEVENT
 UID:ed91deaf8f1c13581c0702fabcb6fc574c40e235@cike-events
 DTSTAMP:20251108T023138Z
 CATEGORIES:ITVALLEY
@@ -642,17 +628,18 @@ URL:https://www.kosiceitvalley.sk/events/mice-day-kosice
 DTSTART;VALUE=DATE:20260528
 END:VEVENT
 BEGIN:VEVENT
-UID:2e43054a13cfdea4b612eb4f733dcc3caf5340df@cike-events
-DTSTAMP:20251108T045302Z
+UID:fee27543a5bb92b00f028e05af338a5ea8363de0@cike-events
+DTSTAMP:20250721T204759Z
 CATEGORIES:ITVALLEY
-SUMMARY:🔵 [ITVALLEY] CEO Breakfast
-LOCATION:DKC Veritas\, Dominikánske námestie 8\, Košice
-DESCRIPTION:Na CEO Breakfast privítame Hugo Gloss z DEKK Institute. Diskus
- ia sa zameria na ekonomickú neistotu\, podnikanie na Slovensku a spoloče
- nskú dôveru. Stretnutie lídrov sa uskutoční 27. mája o 9:00 v DKC Ve
- ritas.\n\nhttps://www.kosiceitvalley.sk/events/ceo-breakfast
-URL:https://www.kosiceitvalley.sk/events/ceo-breakfast
-DTSTART;VALUE=DATE:20260527
+SUMMARY:🔵 [ITVALLEY] SARIO Business Day 2026 v Košiciach
+LOCATION:Kongres hotel Roca\, Košice
+DESCRIPTION:Dňa 28. mája 2026 sa v Košiciach uskutoční podujatie SARIO
+  Business Day\, zamerané na firmy\, ktoré chcú nadviazať nové obchodn
+ é partnerstvá a rozvíjať spoluprácu.\n\nhttps://www.kosiceitvalley.sk
+ /events/sario-business-day-2026-v-kosiciach
+URL:https://www.kosiceitvalley.sk/events/sario-business-day-2026-v-kosiciac
+ h
+DTSTART;VALUE=DATE:20260528
 END:VEVENT
 BEGIN:VEVENT
 UID:9479fbd89ee6ba1417ec4766dcf6f056c55f2627@cike-events
@@ -668,6 +655,19 @@ DESCRIPTION:Online meetup člena klastra bart.sk o praktickom využití AI
  zitie-ai-v-digitalnych-rieseniach
 URL:https://www.kosiceitvalley.sk/events/strategicke-vyuzitie-ai-v-digitaln
  ych-rieseniach
+DTSTART;VALUE=DATE:20260527
+END:VEVENT
+BEGIN:VEVENT
+UID:2e43054a13cfdea4b612eb4f733dcc3caf5340df@cike-events
+DTSTAMP:20251108T045302Z
+CATEGORIES:ITVALLEY
+SUMMARY:🔵 [ITVALLEY] CEO Breakfast
+LOCATION:DKC Veritas\, Dominikánske námestie 8\, Košice
+DESCRIPTION:Na CEO Breakfast privítame Hugo Gloss z DEKK Institute. Diskus
+ ia sa zameria na ekonomickú neistotu\, podnikanie na Slovensku a spoloče
+ nskú dôveru. Stretnutie lídrov sa uskutoční 27. mája o 9:00 v DKC Ve
+ ritas.\n\nhttps://www.kosiceitvalley.sk/events/ceo-breakfast
+URL:https://www.kosiceitvalley.sk/events/ceo-breakfast
 DTSTART;VALUE=DATE:20260527
 END:VEVENT
 BEGIN:VEVENT
@@ -821,6 +821,20 @@ URL:https://www.kosiceitvalley.sk/events/dam-how-to-build-a-startup-as-a-st
 DTSTART;VALUE=DATE:20260415
 END:VEVENT
 BEGIN:VEVENT
+UID:b173e3f3433d4a0013dac03e352e5dd1029bf699@cike-events
+DTSTAMP:20250328T161828Z
+CATEGORIES:ITVALLEY
+SUMMARY:🔵 [ITVALLEY] AI Community Meetup
+LOCATION:Tabačka- kino\, Košice
+DESCRIPTION:Pozývame vás na AI Meetup\, ktorý sa uskutoční 9. apríla 
+ 2026 v Tabačke Kulturfabrik v Košiciach. Podujatie organizuje Košice IT
+  Valley v spolupráci so spoločnosťou AT&T a je určené pre všetkých 
+ nadšencov umelej inteligencie – od študentov až po profesionálov z p
+ raxe.\n\nhttps://www.kosiceitvalley.sk/events/ai-meetup
+URL:https://www.kosiceitvalley.sk/events/ai-meetup
+DTSTART;VALUE=DATE:20260409
+END:VEVENT
+BEGIN:VEVENT
 UID:75703ed0a09947b64a345e581e72fd20435a68a9@cike-events
 DTSTAMP:20250618T072022Z
 CATEGORIES:ITVALLEY
@@ -835,20 +849,6 @@ DESCRIPTION:Odborný online webinár zameraný na pripravovanú smernicu E
  novania-smernica-eu
 URL:https://www.kosiceitvalley.sk/events/odborny-webinar-transparentnost-od
  menovania-smernica-eu
-DTSTART;VALUE=DATE:20260409
-END:VEVENT
-BEGIN:VEVENT
-UID:b173e3f3433d4a0013dac03e352e5dd1029bf699@cike-events
-DTSTAMP:20250328T161828Z
-CATEGORIES:ITVALLEY
-SUMMARY:🔵 [ITVALLEY] AI Community Meetup
-LOCATION:Tabačka- kino\, Košice
-DESCRIPTION:Pozývame vás na AI Meetup\, ktorý sa uskutoční 9. apríla 
- 2026 v Tabačke Kulturfabrik v Košiciach. Podujatie organizuje Košice IT
-  Valley v spolupráci so spoločnosťou AT&T a je určené pre všetkých 
- nadšencov umelej inteligencie – od študentov až po profesionálov z p
- raxe.\n\nhttps://www.kosiceitvalley.sk/events/ai-meetup
-URL:https://www.kosiceitvalley.sk/events/ai-meetup
 DTSTART;VALUE=DATE:20260409
 END:VEVENT
 BEGIN:VEVENT
@@ -2756,20 +2756,6 @@ URL:https://amcham.sk/events/3587/mental-stretching-for-hr
 DTSTART;VALUE=DATE:20260123
 END:VEVENT
 BEGIN:VEVENT
-UID:0ee9ebc724446745d3869dc5dafcc9c816336596@cike-events
-DTSTAMP:20251027T023339Z
-CATEGORIES:SOPK
-SUMMARY:🟧 [SOPK] FINANČNÝ PLÁN – FORECAST 2027 ( ! zmena termínu !
-  )
-DESCRIPTION:FINANČNÝ PLÁN - FORECAST. 2027. Naplánujte financie firmy n
- a rok 2027 už dnes Ako skončí vaša firma rok 2026? Budete mať v roku 
- 2027 dostatok financií na plánovaný rast\, investície a [...] \\n\n\nh
- ttps://www.sopk.sk/event/plan-forecast-2027
-URL:https://www.sopk.sk/event/plan-forecast-2027
-DTSTART:20261209T230000Z
-DTEND:20261211T225959Z
-END:VEVENT
-BEGIN:VEVENT
 UID:70854964eac946b24a0a736c6880b9a459c5deca@cike-events
 DTSTAMP:20250608T030340Z
 CATEGORIES:SOPK
@@ -3122,20 +3108,6 @@ DTSTART:20270510T060000Z
 DTEND:20270516T150000Z
 END:VEVENT
 BEGIN:VEVENT
-UID:26a228900be1f42878d77133a4b49f6f4f415e05@cike-events
-DTSTAMP:20250611T115159Z
-CATEGORIES:SOPK
-SUMMARY:🟧 [SOPK] Seminár: INTRASTAT
-DESCRIPTION:Pozývame Vás na odborné prezenčné školenie INTRASTAT\, kt
- oré Vám poskytne komplexný prehľad a praktický návod\, ako správne 
- uplatňovať legislatívu v oblasti štatistiky obchodu s tovarom medzi č
- lenskými štátmi EÚ a bezchybne [...] \\n\n\nhttps://www.sopk.sk/event/
- seminar-intrastat
-URL:https://www.sopk.sk/event/seminar-intrastat
-DTSTART:20261111T080000Z
-DTEND:20261111T150000Z
-END:VEVENT
-BEGIN:VEVENT
 UID:fac9dabe724ae07c109ee62784dab3a15a2c2228@cike-events
 DTSTAMP:20250602T173046Z
 CATEGORIES:SOPK
@@ -3283,6 +3255,20 @@ DTSTART:20261208T085000Z
 DTEND:20261208T110000Z
 END:VEVENT
 BEGIN:VEVENT
+UID:0ee9ebc724446745d3869dc5dafcc9c816336596@cike-events
+DTSTAMP:20251027T023339Z
+CATEGORIES:SOPK
+SUMMARY:🟧 [SOPK] FINANČNÝ PLÁN – FORECAST 2027 ( ! zmena termínu !
+  )
+DESCRIPTION:FINANČNÝ PLÁN - FORECAST. 2027. Naplánujte financie firmy n
+ a rok 2027 už dnes Ako skončí vaša firma rok 2026? Budete mať v roku 
+ 2027 dostatok financií na plánovaný rast\, investície a [...] \\n\n\nh
+ ttps://www.sopk.sk/event/plan-forecast-2027
+URL:https://www.sopk.sk/event/plan-forecast-2027
+DTSTART:20261209T230000Z
+DTEND:20261211T225959Z
+END:VEVENT
+BEGIN:VEVENT
 UID:46edf032e16b12498445b9e313aaec736734d61b@cike-events
 DTSTAMP:20250811T074017Z
 CATEGORIES:SOPK
@@ -3296,22 +3282,6 @@ DESCRIPTION:Zdravé pracovné a osobné vzťahy fungujú na princípe vyvá
 URL:https://www.sopk.sk/event/ako-vytvarat-dobre-vztahy
 DTSTART:20261210T080000Z
 DTEND:20261210T120000Z
-END:VEVENT
-BEGIN:VEVENT
-UID:89edfa8e2728848e0ddfb599954949932d20c16e@cike-events
-DTSTAMP:20250407T213138Z
-CATEGORIES:SOPK
-SUMMARY:🟧 [SOPK] Webcast: Elektronická fakturácia a digitálne oznamov
- anie údajov z faktúr
-DESCRIPTION:Radi by sme Vás pozvali na webcast na tému Elektronická fakt
- urácia a digitálne oznamovanie údajov z faktúr\, ktorý pre Vás pripr
- avili odborníci Deloitte. Webcast sa uskutoční vo štvrtok 8. októbra 
- 2026 [...] \\n\n\nhttps://www.sopk.sk/event/webcast-elektronicka-fakturaci
- a-a-digitalne-oznamovanie-udajov-z-faktur
-URL:https://www.sopk.sk/event/webcast-elektronicka-fakturacia-a-digitalne-o
- znamovanie-udajov-z-faktur
-DTSTART:20261008T080000Z
-DTEND:20261008T083000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:e7e13d2e7a11762fc702099dbcfdf4f862c78199@cike-events
@@ -3486,18 +3456,18 @@ DTSTART:20261105T080000Z
 DTEND:20261105T150000Z
 END:VEVENT
 BEGIN:VEVENT
-UID:3d9c31b4ebba6b34ba77d19b092d04a525b95a60@cike-events
-DTSTAMP:20250414T225509Z
+UID:26a228900be1f42878d77133a4b49f6f4f415e05@cike-events
+DTSTAMP:20250611T115159Z
 CATEGORIES:SOPK
-SUMMARY:🟧 [SOPK] Business raňajky: Jesenná edícia
-DESCRIPTION:Odštartujte jeseň s novými kontaktmi\, čerstvou dávkou in
- špirácie a možnosťami pre rozvoj vášho podnikania! Bratislavská reg
- ionálna komora SOPK vás srdečne pozýva na neformálne ranné Business 
- raňajky. Čaká vás skvelá káva\, výborné [...] \\n\n\nhttps://www.s
- opk.sk/event/business-ranajky-jesenna-edicia
-URL:https://www.sopk.sk/event/business-ranajky-jesenna-edicia
-DTSTART:20260922T070000Z
-DTEND:20260922T093000Z
+SUMMARY:🟧 [SOPK] Seminár: INTRASTAT
+DESCRIPTION:Pozývame Vás na odborné prezenčné školenie INTRASTAT\, kt
+ oré Vám poskytne komplexný prehľad a praktický návod\, ako správne 
+ uplatňovať legislatívu v oblasti štatistiky obchodu s tovarom medzi č
+ lenskými štátmi EÚ a bezchybne [...] \\n\n\nhttps://www.sopk.sk/event/
+ seminar-intrastat
+URL:https://www.sopk.sk/event/seminar-intrastat
+DTSTART:20261111T080000Z
+DTEND:20261111T150000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:b0a2f60ae7f467a3abb69d8299b272b73dfd81f3@cike-events
@@ -3670,19 +3640,20 @@ DTSTART:20261008T070000Z
 DTEND:20261008T120000Z
 END:VEVENT
 BEGIN:VEVENT
-UID:fb273cb422a26e52797c681087d5abbf79ba4752@cike-events
-DTSTAMP:20250514T201340Z
+UID:89edfa8e2728848e0ddfb599954949932d20c16e@cike-events
+DTSTAMP:20250407T213138Z
 CATEGORIES:SOPK
-SUMMARY:🟧 [SOPK] Slovensko-kazašské obchodné fórum
-LOCATION:Robotnícky dom\, Banská Bystrica
-DESCRIPTION:Vážení podnikatelia\, pozývame Vás na Slovensko-kazašské
-  obchodné fórum\, ktoré sa bude konať 23. júna 2026 so začiatkom o 9
- :30 hod. v Robotníckom dome v Banskej Bystrici. PROGRAM: 9:30 - 10:00 Reg
- istrácia [...] \\n\n\nhttps://www.sopk.sk/event/slovensko-kazasske-obchod
- ne-forum
-URL:https://www.sopk.sk/event/slovensko-kazasske-obchodne-forum
-DTSTART:20260623T073000Z
-DTEND:20260623T143000Z
+SUMMARY:🟧 [SOPK] Webcast: Elektronická fakturácia a digitálne oznamov
+ anie údajov z faktúr
+DESCRIPTION:Radi by sme Vás pozvali na webcast na tému Elektronická fakt
+ urácia a digitálne oznamovanie údajov z faktúr\, ktorý pre Vás pripr
+ avili odborníci Deloitte. Webcast sa uskutoční vo štvrtok 8. októbra 
+ 2026 [...] \\n\n\nhttps://www.sopk.sk/event/webcast-elektronicka-fakturaci
+ a-a-digitalne-oznamovanie-udajov-z-faktur
+URL:https://www.sopk.sk/event/webcast-elektronicka-fakturacia-a-digitalne-o
+ znamovanie-udajov-z-faktur
+DTSTART:20261008T080000Z
+DTEND:20261008T083000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:6240e28a4e4aa729e51c59b82e2ab79766fe7c22@cike-events
@@ -3857,19 +3828,18 @@ DTSTART:20260917T070000Z
 DTEND:20260917T113000Z
 END:VEVENT
 BEGIN:VEVENT
-UID:7e69980ea933d5c1a3133d9a2ee1f7540e4d2e67@cike-events
-DTSTAMP:20250910T192342Z
+UID:3d9c31b4ebba6b34ba77d19b092d04a525b95a60@cike-events
+DTSTAMP:20250414T225509Z
 CATEGORIES:SOPK
-SUMMARY:🟧 [SOPK] webinár – Mzda\, príplatky ku mzde\, príspevok na 
- rekreáciu a športovú činnosť dieťaťa
-DESCRIPTION:Nitrianska regionálna komora SOPK Vás 28.5.2026 od 09:00 - 13
- :30 hod pozýva na webinár – Mzda\, príplatky ku mzde\, príspevok na
-  rekreáciu a športovú činnosť dieťaťa kód:20260528   Lektor: RN
- Dr. Jozef Mihál Čas: 9:00 – [...] \\n\n\nhttps://www.sopk.sk/event/26
- 373
-URL:https://www.sopk.sk/event/26373
-DTSTART:20260528T070000Z
-DTEND:20260528T113000Z
+SUMMARY:🟧 [SOPK] Business raňajky: Jesenná edícia
+DESCRIPTION:Odštartujte jeseň s novými kontaktmi\, čerstvou dávkou in
+ špirácie a možnosťami pre rozvoj vášho podnikania! Bratislavská reg
+ ionálna komora SOPK vás srdečne pozýva na neformálne ranné Business 
+ raňajky. Čaká vás skvelá káva\, výborné [...] \\n\n\nhttps://www.s
+ opk.sk/event/business-ranajky-jesenna-edicia
+URL:https://www.sopk.sk/event/business-ranajky-jesenna-edicia
+DTSTART:20260922T070000Z
+DTEND:20260922T093000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:cf38867bd7c937a54897eb53c8ad3e27a4412c3a@cike-events
@@ -4046,20 +4016,19 @@ DTSTART:20260617T220000Z
 DTEND:20260620T215959Z
 END:VEVENT
 BEGIN:VEVENT
-UID:4bb8b0fd83715ea37970067a7260378140ebcd75@cike-events
-DTSTAMP:20250807T075004Z
+UID:fb273cb422a26e52797c681087d5abbf79ba4752@cike-events
+DTSTAMP:20250514T201340Z
 CATEGORIES:SOPK
-SUMMARY:🟧 [SOPK] Fórum digitálnej transformácie – podporíme Vaše 
- zmeny našimi projektami
-DESCRIPTION:Slovenská obchodná a priemyselná komora v spolupráci s Digi
- tálnou koalíciou Vás pozývajú na workshop: „Fórum digitálnej tran
- sformácie – podporíme Vaše zmeny našimi projektami“. Digitálna ko
- alícia je [...] \\n\n\nhttps://www.sopk.sk/event/forum-digitalnej-transfo
- rmacie-podporime-vase-zmeny-nasimi-projektami-2
-URL:https://www.sopk.sk/event/forum-digitalnej-transformacie-podporime-vase
- -zmeny-nasimi-projektami-2
-DTSTART:20260519T220000Z
-DTEND:20260520T215959Z
+SUMMARY:🟧 [SOPK] Slovensko-kazašské obchodné fórum
+LOCATION:Robotnícky dom\, Banská Bystrica
+DESCRIPTION:Vážení podnikatelia\, pozývame Vás na Slovensko-kazašské
+  obchodné fórum\, ktoré sa bude konať 23. júna 2026 so začiatkom o 9
+ :30 hod. v Robotníckom dome v Banskej Bystrici. PROGRAM: 9:30 - 10:00 Reg
+ istrácia [...] \\n\n\nhttps://www.sopk.sk/event/slovensko-kazasske-obchod
+ ne-forum
+URL:https://www.sopk.sk/event/slovensko-kazasske-obchodne-forum
+DTSTART:20260623T073000Z
+DTEND:20260623T143000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:05eb0894b3c6e44097beb5c8c2502bfdfc6c25b8@cike-events
@@ -4223,21 +4192,19 @@ DTSTART:20260528T060000Z
 DTEND:20260528T150000Z
 END:VEVENT
 BEGIN:VEVENT
-UID:fa71fc6904bf8f2340002c14f5b11799f2461065@cike-events
-DTSTAMP:20250714T001750Z
+UID:7e69980ea933d5c1a3133d9a2ee1f7540e4d2e67@cike-events
+DTSTAMP:20250910T192342Z
 CATEGORIES:SOPK
-SUMMARY:🟧 [SOPK] Business raňajky: Nová forma investičnej pomoci pre 
- podnikateľov
-LOCATION:Prešovská regionálna komora\, Vajanského 10\, Prešov\, 080 01
-DESCRIPTION:Slovenská obchodná a priemyselná komora v spolupráci so Slo
- venskou záručnou a rozvojovou bankou\, a.s. pobočka Prešov Vás pozýv
- a na business raňajok: "Nová forma investičnej pomoci pre podnikateľov
- " V rámci business raňajok [...] \\n\n\nhttps://www.sopk.sk/event/busine
- ss-ranajky-nova-forma-investicnej-pomoci-pre-podnikatelov
-URL:https://www.sopk.sk/event/business-ranajky-nova-forma-investicnej-pomoc
- i-pre-podnikatelov
-DTSTART:20260331T073000Z
-DTEND:20260331T093000Z
+SUMMARY:🟧 [SOPK] webinár – Mzda\, príplatky ku mzde\, príspevok na 
+ rekreáciu a športovú činnosť dieťaťa
+DESCRIPTION:Nitrianska regionálna komora SOPK Vás 28.5.2026 od 09:00 - 13
+ :30 hod pozýva na webinár – Mzda\, príplatky ku mzde\, príspevok na
+  rekreáciu a športovú činnosť dieťaťa kód:20260528   Lektor: RN
+ Dr. Jozef Mihál Čas: 9:00 – [...] \\n\n\nhttps://www.sopk.sk/event/26
+ 373
+URL:https://www.sopk.sk/event/26373
+DTSTART:20260528T070000Z
+DTEND:20260528T113000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:04d24d4d949bddeb631415fb30e964a754d2a822@cike-events
@@ -4413,5 +4380,21 @@ DESCRIPTION:Banskobystrická regionálna komora SOPK Vás pozýva na semin
 URL:https://www.sopk.sk/event/incoterms-2020-nove-pravidla-stare-problemy-4
 DTSTART:20260519T070000Z
 DTEND:20260519T110000Z
+END:VEVENT
+BEGIN:VEVENT
+UID:4bb8b0fd83715ea37970067a7260378140ebcd75@cike-events
+DTSTAMP:20250807T075004Z
+CATEGORIES:SOPK
+SUMMARY:🟧 [SOPK] Fórum digitálnej transformácie – podporíme Vaše 
+ zmeny našimi projektami
+DESCRIPTION:Slovenská obchodná a priemyselná komora v spolupráci s Digi
+ tálnou koalíciou Vás pozývajú na workshop: „Fórum digitálnej tran
+ sformácie – podporíme Vaše zmeny našimi projektami“. Digitálna ko
+ alícia je [...] \\n\n\nhttps://www.sopk.sk/event/forum-digitalnej-transfo
+ rmacie-podporime-vase-zmeny-nasimi-projektami-2
+URL:https://www.sopk.sk/event/forum-digitalnej-transformacie-podporime-vase
+ -zmeny-nasimi-projektami-2
+DTSTART:20260519T220000Z
+DTEND:20260520T215959Z
 END:VEVENT
 END:VCALENDAR
