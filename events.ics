@@ -848,20 +848,6 @@ URL:https://www.kosiceitvalley.sk/events/dam-how-to-build-a-startup-as-a-st
 DTSTART;VALUE=DATE:20260415
 END:VEVENT
 BEGIN:VEVENT
-UID:b173e3f3433d4a0013dac03e352e5dd1029bf699@cike-events
-DTSTAMP:20250328T161828Z
-CATEGORIES:ITVALLEY
-SUMMARY:🔵 [ITVALLEY] AI Community Meetup
-LOCATION:Tabačka- kino\, Košice
-DESCRIPTION:Pozývame vás na AI Meetup\, ktorý sa uskutoční 9. apríla 
- 2026 v Tabačke Kulturfabrik v Košiciach. Podujatie organizuje Košice IT
-  Valley v spolupráci so spoločnosťou AT&T a je určené pre všetkých 
- nadšencov umelej inteligencie – od študentov až po profesionálov z p
- raxe.\n\nhttps://www.kosiceitvalley.sk/events/ai-meetup
-URL:https://www.kosiceitvalley.sk/events/ai-meetup
-DTSTART;VALUE=DATE:20260409
-END:VEVENT
-BEGIN:VEVENT
 UID:75703ed0a09947b64a345e581e72fd20435a68a9@cike-events
 DTSTAMP:20250618T072022Z
 CATEGORIES:ITVALLEY
@@ -876,6 +862,20 @@ DESCRIPTION:Odborný online webinár zameraný na pripravovanú smernicu E
  novania-smernica-eu
 URL:https://www.kosiceitvalley.sk/events/odborny-webinar-transparentnost-od
  menovania-smernica-eu
+DTSTART;VALUE=DATE:20260409
+END:VEVENT
+BEGIN:VEVENT
+UID:b173e3f3433d4a0013dac03e352e5dd1029bf699@cike-events
+DTSTAMP:20250328T161828Z
+CATEGORIES:ITVALLEY
+SUMMARY:🔵 [ITVALLEY] AI Community Meetup
+LOCATION:Tabačka- kino\, Košice
+DESCRIPTION:Pozývame vás na AI Meetup\, ktorý sa uskutoční 9. apríla 
+ 2026 v Tabačke Kulturfabrik v Košiciach. Podujatie organizuje Košice IT
+  Valley v spolupráci so spoločnosťou AT&T a je určené pre všetkých 
+ nadšencov umelej inteligencie – od študentov až po profesionálov z p
+ raxe.\n\nhttps://www.kosiceitvalley.sk/events/ai-meetup
+URL:https://www.kosiceitvalley.sk/events/ai-meetup
 DTSTART;VALUE=DATE:20260409
 END:VEVENT
 BEGIN:VEVENT
@@ -1212,22 +1212,6 @@ URL:https://www.kosiceitvalley.sk/events/fail-fast-grow-smart
 DTSTART;VALUE=DATE:20251027
 END:VEVENT
 BEGIN:VEVENT
-UID:fe32f8a37640c009b52247787638be4e48dbdefa@cike-events
-DTSTAMP:20250725T223408Z
-CATEGORIES:ITVALLEY
-SUMMARY:🔵 [ITVALLEY] PROMPT TO PRODUCTION\, Ako stavať a spravovať AI 
- systémy
-LOCATION:Kasárne/Kulturpark\, budova Bravo - 3. poschodie
-DESCRIPTION:Cassovia Code Meetup ukáže\, ako premeniť LLM z experimentu 
- na spoľahlivý a efektívny prvok komplexných riešení. O svoje skúsen
- osti sa podelia Martin Majerníček (Nordics) a Viktor Mitruk (First Line 
- Software).\n\nhttps://www.kosiceitvalley.sk/events/prompt-to-production-ak
- o-stavat-a-spravovat-ai-systemy
-URL:https://www.kosiceitvalley.sk/events/prompt-to-production-ako-stavat-a-
- spravovat-ai-systemy
-DTSTART;VALUE=DATE:20251022
-END:VEVENT
-BEGIN:VEVENT
 UID:824a18c3e006d39aa962abc14ad77fefe8833374@cike-events
 DTSTAMP:20251203T163550Z
 CATEGORIES:ITVALLEY
@@ -1242,6 +1226,22 @@ DESCRIPTION:Prednáška ukáže\, ako môžu dátoví analytici uplatniť p
  ntrepreneurship-as-a-possibility-for-data-analysts
 URL:https://www.kosiceitvalley.sk/events/dam-entrepreneurship-as-a-possibil
  ity-for-data-analysts
+DTSTART;VALUE=DATE:20251022
+END:VEVENT
+BEGIN:VEVENT
+UID:fe32f8a37640c009b52247787638be4e48dbdefa@cike-events
+DTSTAMP:20250725T223408Z
+CATEGORIES:ITVALLEY
+SUMMARY:🔵 [ITVALLEY] PROMPT TO PRODUCTION\, Ako stavať a spravovať AI 
+ systémy
+LOCATION:Kasárne/Kulturpark\, budova Bravo - 3. poschodie
+DESCRIPTION:Cassovia Code Meetup ukáže\, ako premeniť LLM z experimentu 
+ na spoľahlivý a efektívny prvok komplexných riešení. O svoje skúsen
+ osti sa podelia Martin Majerníček (Nordics) a Viktor Mitruk (First Line 
+ Software).\n\nhttps://www.kosiceitvalley.sk/events/prompt-to-production-ak
+ o-stavat-a-spravovat-ai-systemy
+URL:https://www.kosiceitvalley.sk/events/prompt-to-production-ako-stavat-a-
+ spravovat-ai-systemy
 DTSTART;VALUE=DATE:20251022
 END:VEVENT
 BEGIN:VEVENT
@@ -2869,6 +2869,38 @@ DTSTART:20270126T080000Z
 DTEND:20270126T140000Z
 END:VEVENT
 BEGIN:VEVENT
+UID:46f052eaefee365e883ce4ae0f40adde06476790@cike-events
+DTSTAMP:20250922T052430Z
+CATEGORIES:SOPK
+SUMMARY:🟧 [SOPK] Konferencia Očakávaný vývoj slovenskej ekonomiky v 
+ roku 2027
+LOCATION:Hotel Lindner\, Bratislava\, Metodova 4\, Bratislava
+DESCRIPTION:Ak vás zaujíma súčasný stav a budúci vývoj v oblasti slo
+ venskej a svetovej ekonomiky v roku 2027\, pozývame Vás na ekonomickú k
+ onferenciu\, ktorej jubilejný 30. ročník sa bude konať 26. januára [.
+ ..] \\n\n\nhttps://www.sopk.sk/event/konferencia-ocakavany-vyvoj-slovenske
+ j-ekonomiky-v-roku-2027
+URL:https://www.sopk.sk/event/konferencia-ocakavany-vyvoj-slovenskej-ekonom
+ iky-v-roku-2027
+DTSTART:20270126T090000Z
+DTEND:20270126T120000Z
+END:VEVENT
+BEGIN:VEVENT
+UID:1ec84d31f77deab921bd7ce481b74a1e083dcc50@cike-events
+DTSTAMP:20250814T011332Z
+CATEGORIES:SOPK
+SUMMARY:🟧 [SOPK] Nový Colný kódex Únie (EÚ) 2026/2108
+DESCRIPTION:Banskobystrická regionálna komora SOPK Vás pozýva na semin
+ ár „Nový Colný kódex Únie (EÚ) 2026/2108“\, ktorý sa bude kona
+ ť  dňa 02.02. od 8.30h do 15:00h. v zasadačke Banskobystrickej RK SOP
+ K\, Nám. Š. Moysesa [...] \\n\n\nhttps://www.sopk.sk/event/novy-colny-ko
+ dex-unie-eu-2026-2108-zmena-terminu
+URL:https://www.sopk.sk/event/novy-colny-kodex-unie-eu-2026-2108-zmena-term
+ inu
+DTSTART:20270202T073000Z
+DTEND:20270202T140000Z
+END:VEVENT
+BEGIN:VEVENT
 UID:1798a18f6cd64892bc1ec2b0a245e348c59cd15d@cike-events
 DTSTAMP:20251228T171601Z
 CATEGORIES:SOPK
@@ -3024,6 +3056,19 @@ URL:https://www.sopk.sk/event/valne-zasadnutie-trencianskej-regionalnej-kom
  ory-sopk
 DTSTART:20270309T120000Z
 DTEND:20270309T150000Z
+END:VEVENT
+BEGIN:VEVENT
+UID:418e90014b83b91f6294f4d4f289953454993ebd@cike-events
+DTSTAMP:20250331T111159Z
+CATEGORIES:SOPK
+SUMMARY:🟧 [SOPK] Valné zhromaždenie Banskobystrickej regionálnej komo
+ ry
+DESCRIPTION:https://www.sopk.sk/event/valne-zhromazdenie-banskobystrickej-r
+ egionalnej-komory
+URL:https://www.sopk.sk/event/valne-zhromazdenie-banskobystrickej-regionaln
+ ej-komory
+DTSTART:20270310T230000Z
+DTEND:20270311T225959Z
 END:VEVENT
 BEGIN:VEVENT
 UID:0196963d69a3bb3c61f922534bdabc47fc138270@cike-events
