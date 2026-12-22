@@ -138,19 +138,6 @@ URL:https://www.kosiceitvalley.sk/events/industry-4-0-showroom-mitsubishi-e
 DTSTART;VALUE=DATE:20261124
 END:VEVENT
 BEGIN:VEVENT
-UID:66a17d068af7d49b9b28ad359a1ed435d36d17df@cike-events
-DTSTAMP:20250630T005310Z
-CATEGORIES:ITVALLEY
-SUMMARY:🔵 [ITVALLEY] Od obchodu až po výrobu
-LOCATION:Bezplatný webinár
-DESCRIPTION:Naša členská spoločnosť Telegrafia\, a.s. pozýva na bezpl
- atný online webinár Od obchodu po výrobu\, ktorý ukáže\, ako efektí
- vne prepojiť obchod\, sklad a výrobu v jednom systéme.\n\nhttps://www.k
- osiceitvalley.sk/events/od-obchodu-az-po-vyrobu
-URL:https://www.kosiceitvalley.sk/events/od-obchodu-az-po-vyrobu
-DTSTART;VALUE=DATE:20261119
-END:VEVENT
-BEGIN:VEVENT
 UID:306f1c377a7a82bd977c368ff1c4770ed56afc92@cike-events
 DTSTAMP:20250805T223722Z
 CATEGORIES:ITVALLEY
@@ -164,6 +151,19 @@ DESCRIPTION:Ako zabezpečiť kontinuitu firmy\, ochrániť jej majetok a za
  sa-firma-pripravena-fungovat-aj-bez-vas
 URL:https://www.kosiceitvalley.sk/events/je-vasa-firma-pripravena-fungovat-
  aj-bez-vas
+DTSTART;VALUE=DATE:20261119
+END:VEVENT
+BEGIN:VEVENT
+UID:66a17d068af7d49b9b28ad359a1ed435d36d17df@cike-events
+DTSTAMP:20250630T005310Z
+CATEGORIES:ITVALLEY
+SUMMARY:🔵 [ITVALLEY] Od obchodu až po výrobu
+LOCATION:Bezplatný webinár
+DESCRIPTION:Naša členská spoločnosť Telegrafia\, a.s. pozýva na bezpl
+ atný online webinár Od obchodu po výrobu\, ktorý ukáže\, ako efektí
+ vne prepojiť obchod\, sklad a výrobu v jednom systéme.\n\nhttps://www.k
+ osiceitvalley.sk/events/od-obchodu-az-po-vyrobu
+URL:https://www.kosiceitvalley.sk/events/od-obchodu-az-po-vyrobu
 DTSTART;VALUE=DATE:20261119
 END:VEVENT
 BEGIN:VEVENT
@@ -196,21 +196,6 @@ URL:https://www.kosiceitvalley.sk/events/business-breakfast-ai-for-leaders-
 DTSTART;VALUE=DATE:20261112
 END:VEVENT
 BEGIN:VEVENT
-UID:6c549c86719415a0c5f31262fc239310c16c3585@cike-events
-DTSTAMP:20250721T184549Z
-CATEGORIES:ITVALLEY
-SUMMARY:🔵 [ITVALLEY] Hackathon | Code. Solve. Impact.
-LOCATION:UVP Technicom\, Němcovej 5
-DESCRIPTION:Programovanie. Mentoring. Zábava. Účastníkov čaká intenz
- ívne 24-hodinové podujatie\, počas ktorého budú riešiť technické v
- ýzvy\, konzultovať svoje nápady s mentormi a pracovať na funkčných a
-  inovatívnych riešeniach.\n\nhttps://www.kosiceitvalley.sk/events/hackat
- on
-URL:https://www.kosiceitvalley.sk/events/hackaton
-DTSTART;VALUE=DATE:20261110
-DTEND;VALUE=DATE:20261112
-END:VEVENT
-BEGIN:VEVENT
 UID:46f8f7eda441d06314f8fddc44840d8a911e335b@cike-events
 DTSTAMP:20250320T065634Z
 CATEGORIES:ITVALLEY
@@ -224,6 +209,21 @@ DESCRIPTION:AI už dnes mení spôsob\, akým plánujeme projekty\, riadime
 URL:https://www.kosiceitvalley.sk/events/buducnost-netechnickych-roli-v-ere
  -ai
 DTSTART;VALUE=DATE:20261110
+END:VEVENT
+BEGIN:VEVENT
+UID:6c549c86719415a0c5f31262fc239310c16c3585@cike-events
+DTSTAMP:20250721T184549Z
+CATEGORIES:ITVALLEY
+SUMMARY:🔵 [ITVALLEY] Hackathon | Code. Solve. Impact.
+LOCATION:UVP Technicom\, Němcovej 5
+DESCRIPTION:Programovanie. Mentoring. Zábava. Účastníkov čaká intenz
+ ívne 24-hodinové podujatie\, počas ktorého budú riešiť technické v
+ ýzvy\, konzultovať svoje nápady s mentormi a pracovať na funkčných a
+  inovatívnych riešeniach.\n\nhttps://www.kosiceitvalley.sk/events/hackat
+ on
+URL:https://www.kosiceitvalley.sk/events/hackaton
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261112
 END:VEVENT
 BEGIN:VEVENT
 UID:0a473b2dedfced3bf91864ecb99a12c5e1ce4145@cike-events
@@ -848,6 +848,20 @@ URL:https://www.kosiceitvalley.sk/events/dam-how-to-build-a-startup-as-a-st
 DTSTART;VALUE=DATE:20260415
 END:VEVENT
 BEGIN:VEVENT
+UID:b173e3f3433d4a0013dac03e352e5dd1029bf699@cike-events
+DTSTAMP:20250328T161828Z
+CATEGORIES:ITVALLEY
+SUMMARY:🔵 [ITVALLEY] AI Community Meetup
+LOCATION:Tabačka- kino\, Košice
+DESCRIPTION:Pozývame vás na AI Meetup\, ktorý sa uskutoční 9. apríla 
+ 2026 v Tabačke Kulturfabrik v Košiciach. Podujatie organizuje Košice IT
+  Valley v spolupráci so spoločnosťou AT&T a je určené pre všetkých 
+ nadšencov umelej inteligencie – od študentov až po profesionálov z p
+ raxe.\n\nhttps://www.kosiceitvalley.sk/events/ai-meetup
+URL:https://www.kosiceitvalley.sk/events/ai-meetup
+DTSTART;VALUE=DATE:20260409
+END:VEVENT
+BEGIN:VEVENT
 UID:75703ed0a09947b64a345e581e72fd20435a68a9@cike-events
 DTSTAMP:20250618T072022Z
 CATEGORIES:ITVALLEY
@@ -862,20 +876,6 @@ DESCRIPTION:Odborný online webinár zameraný na pripravovanú smernicu E
  novania-smernica-eu
 URL:https://www.kosiceitvalley.sk/events/odborny-webinar-transparentnost-od
  menovania-smernica-eu
-DTSTART;VALUE=DATE:20260409
-END:VEVENT
-BEGIN:VEVENT
-UID:b173e3f3433d4a0013dac03e352e5dd1029bf699@cike-events
-DTSTAMP:20250328T161828Z
-CATEGORIES:ITVALLEY
-SUMMARY:🔵 [ITVALLEY] AI Community Meetup
-LOCATION:Tabačka- kino\, Košice
-DESCRIPTION:Pozývame vás na AI Meetup\, ktorý sa uskutoční 9. apríla 
- 2026 v Tabačke Kulturfabrik v Košiciach. Podujatie organizuje Košice IT
-  Valley v spolupráci so spoločnosťou AT&T a je určené pre všetkých 
- nadšencov umelej inteligencie – od študentov až po profesionálov z p
- raxe.\n\nhttps://www.kosiceitvalley.sk/events/ai-meetup
-URL:https://www.kosiceitvalley.sk/events/ai-meetup
 DTSTART;VALUE=DATE:20260409
 END:VEVENT
 BEGIN:VEVENT
@@ -1935,6 +1935,17 @@ DESCRIPTION:Conference\n\nhttps://amcham.sk/events/3746/energy-digital-conf
  erence-2027
 URL:https://amcham.sk/events/3746/energy-digital-conference-2027
 DTSTART;VALUE=DATE:20260316
+END:VEVENT
+BEGIN:VEVENT
+UID:bca47fb3e895d9d290642bac8eca402e08d23bac@cike-events
+DTSTAMP:20251020T050302Z
+CATEGORIES:AMCHAM
+SUMMARY:🟢 [AMCHAM] STEP Bratislava Conference 2027
+LOCATION:Reduta\, Bratislava (side entrance on Mostová street)
+DESCRIPTION:organized by Hillbridges\n\nhttps://amcham.sk/events/3759/step-
+ bratislava-conference-2027
+URL:https://amcham.sk/events/3759/step-bratislava-conference-2027
+DTSTART;VALUE=DATE:20260408
 END:VEVENT
 BEGIN:VEVENT
 UID:38ca4baf892d0344ba4454d9a22c9474eef1d339@cike-events
