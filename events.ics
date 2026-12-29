@@ -138,19 +138,6 @@ URL:https://www.kosiceitvalley.sk/events/industry-4-0-showroom-mitsubishi-e
 DTSTART;VALUE=DATE:20261124
 END:VEVENT
 BEGIN:VEVENT
-UID:66a17d068af7d49b9b28ad359a1ed435d36d17df@cike-events
-DTSTAMP:20250630T005310Z
-CATEGORIES:ITVALLEY
-SUMMARY:🔵 [ITVALLEY] Od obchodu až po výrobu
-LOCATION:Bezplatný webinár
-DESCRIPTION:Naša členská spoločnosť Telegrafia\, a.s. pozýva na bezpl
- atný online webinár Od obchodu po výrobu\, ktorý ukáže\, ako efektí
- vne prepojiť obchod\, sklad a výrobu v jednom systéme.\n\nhttps://www.k
- osiceitvalley.sk/events/od-obchodu-az-po-vyrobu
-URL:https://www.kosiceitvalley.sk/events/od-obchodu-az-po-vyrobu
-DTSTART;VALUE=DATE:20261119
-END:VEVENT
-BEGIN:VEVENT
 UID:306f1c377a7a82bd977c368ff1c4770ed56afc92@cike-events
 DTSTAMP:20250805T223722Z
 CATEGORIES:ITVALLEY
@@ -164,6 +151,19 @@ DESCRIPTION:Ako zabezpečiť kontinuitu firmy\, ochrániť jej majetok a za
  sa-firma-pripravena-fungovat-aj-bez-vas
 URL:https://www.kosiceitvalley.sk/events/je-vasa-firma-pripravena-fungovat-
  aj-bez-vas
+DTSTART;VALUE=DATE:20261119
+END:VEVENT
+BEGIN:VEVENT
+UID:66a17d068af7d49b9b28ad359a1ed435d36d17df@cike-events
+DTSTAMP:20250630T005310Z
+CATEGORIES:ITVALLEY
+SUMMARY:🔵 [ITVALLEY] Od obchodu až po výrobu
+LOCATION:Bezplatný webinár
+DESCRIPTION:Naša členská spoločnosť Telegrafia\, a.s. pozýva na bezpl
+ atný online webinár Od obchodu po výrobu\, ktorý ukáže\, ako efektí
+ vne prepojiť obchod\, sklad a výrobu v jednom systéme.\n\nhttps://www.k
+ osiceitvalley.sk/events/od-obchodu-az-po-vyrobu
+URL:https://www.kosiceitvalley.sk/events/od-obchodu-az-po-vyrobu
 DTSTART;VALUE=DATE:20261119
 END:VEVENT
 BEGIN:VEVENT
@@ -447,21 +447,6 @@ URL:https://www.kosiceitvalley.sk/events/lokalne-korene-globalne-moznosti
 DTSTART;VALUE=DATE:20260625
 END:VEVENT
 BEGIN:VEVENT
-UID:227c4211ebd28099caa8d7e30de9b693a8395072@cike-events
-DTSTAMP:20250227T100732Z
-CATEGORIES:ITVALLEY
-SUMMARY:🔵 [ITVALLEY] ESG Awards 2026
-LOCATION:Hotel & Restaurant Resort Barca
-DESCRIPTION:V Košice IT Valley otvárame druhý ročník ocenenia ESG Awar
- ds\, iniciatívy\, ktorá oceňuje firmy a jednotlivcov významne prispiev
- ajúcich k udržateľnému rozvoju východného Slovenska a prinášajúci
- ch výnimočné výsledky v oblasti environmentálnych\, sociálnych a ria
- diacich aspektov podnikania.\n\nhttps://www.kosiceitvalley.sk/events/esg-a
- wards-2026
-URL:https://www.kosiceitvalley.sk/events/esg-awards-2026
-DTSTART;VALUE=DATE:20260623
-END:VEVENT
-BEGIN:VEVENT
 UID:f2ed1b5d4dd669198f88f035c96d9b72fea864df@cike-events
 DTSTAMP:20251012T075924Z
 CATEGORIES:ITVALLEY
@@ -475,6 +460,21 @@ DESCRIPTION:Za posledné roky sme úspešne etablovali koncepty Summer Nigh
  ://www.kosiceitvalley.sk/events/summer-night-out-s-kosice-it-valley
 URL:https://www.kosiceitvalley.sk/events/summer-night-out-s-kosice-it-valle
  y
+DTSTART;VALUE=DATE:20260623
+END:VEVENT
+BEGIN:VEVENT
+UID:227c4211ebd28099caa8d7e30de9b693a8395072@cike-events
+DTSTAMP:20250227T100732Z
+CATEGORIES:ITVALLEY
+SUMMARY:🔵 [ITVALLEY] ESG Awards 2026
+LOCATION:Hotel & Restaurant Resort Barca
+DESCRIPTION:V Košice IT Valley otvárame druhý ročník ocenenia ESG Awar
+ ds\, iniciatívy\, ktorá oceňuje firmy a jednotlivcov významne prispiev
+ ajúcich k udržateľnému rozvoju východného Slovenska a prinášajúci
+ ch výnimočné výsledky v oblasti environmentálnych\, sociálnych a ria
+ diacich aspektov podnikania.\n\nhttps://www.kosiceitvalley.sk/events/esg-a
+ wards-2026
+URL:https://www.kosiceitvalley.sk/events/esg-awards-2026
 DTSTART;VALUE=DATE:20260623
 END:VEVENT
 BEGIN:VEVENT
@@ -848,6 +848,20 @@ URL:https://www.kosiceitvalley.sk/events/dam-how-to-build-a-startup-as-a-st
 DTSTART;VALUE=DATE:20260415
 END:VEVENT
 BEGIN:VEVENT
+UID:b173e3f3433d4a0013dac03e352e5dd1029bf699@cike-events
+DTSTAMP:20250328T161828Z
+CATEGORIES:ITVALLEY
+SUMMARY:🔵 [ITVALLEY] AI Community Meetup
+LOCATION:Tabačka- kino\, Košice
+DESCRIPTION:Pozývame vás na AI Meetup\, ktorý sa uskutoční 9. apríla 
+ 2026 v Tabačke Kulturfabrik v Košiciach. Podujatie organizuje Košice IT
+  Valley v spolupráci so spoločnosťou AT&T a je určené pre všetkých 
+ nadšencov umelej inteligencie – od študentov až po profesionálov z p
+ raxe.\n\nhttps://www.kosiceitvalley.sk/events/ai-meetup
+URL:https://www.kosiceitvalley.sk/events/ai-meetup
+DTSTART;VALUE=DATE:20260409
+END:VEVENT
+BEGIN:VEVENT
 UID:75703ed0a09947b64a345e581e72fd20435a68a9@cike-events
 DTSTAMP:20250618T072022Z
 CATEGORIES:ITVALLEY
@@ -862,20 +876,6 @@ DESCRIPTION:Odborný online webinár zameraný na pripravovanú smernicu E
  novania-smernica-eu
 URL:https://www.kosiceitvalley.sk/events/odborny-webinar-transparentnost-od
  menovania-smernica-eu
-DTSTART;VALUE=DATE:20260409
-END:VEVENT
-BEGIN:VEVENT
-UID:b173e3f3433d4a0013dac03e352e5dd1029bf699@cike-events
-DTSTAMP:20250328T161828Z
-CATEGORIES:ITVALLEY
-SUMMARY:🔵 [ITVALLEY] AI Community Meetup
-LOCATION:Tabačka- kino\, Košice
-DESCRIPTION:Pozývame vás na AI Meetup\, ktorý sa uskutoční 9. apríla 
- 2026 v Tabačke Kulturfabrik v Košiciach. Podujatie organizuje Košice IT
-  Valley v spolupráci so spoločnosťou AT&T a je určené pre všetkých 
- nadšencov umelej inteligencie – od študentov až po profesionálov z p
- raxe.\n\nhttps://www.kosiceitvalley.sk/events/ai-meetup
-URL:https://www.kosiceitvalley.sk/events/ai-meetup
 DTSTART;VALUE=DATE:20260409
 END:VEVENT
 BEGIN:VEVENT
